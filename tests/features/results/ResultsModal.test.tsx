@@ -120,4 +120,16 @@ describe('ResultsModal', () => {
     fireEvent.click(screen.getByRole('button', { name: /novo simulado/i }));
     expect(onNewQuiz).toHaveBeenCalledOnce();
   });
+
+  it('renders a main landmark', () => {
+    renderResults();
+    expect(screen.getByRole('main')).toBeInTheDocument();
+  });
+
+  it('all buttons have type="button"', () => {
+    renderResults();
+    screen.getAllByRole('button').forEach((btn) => {
+      expect(btn).toHaveAttribute('type', 'button');
+    });
+  });
 });

@@ -24,12 +24,12 @@ export function ResultsModal({ result, onRetry, onNewQuiz }: ResultsModalProps) 
   }
 
   return (
-    <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
-      <div className="bg-white rounded-2xl shadow-md w-full max-w-2xl p-8 flex flex-col gap-6">
+    <main className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
+      <div className="bg-white rounded-2xl shadow-md w-full max-w-2xl p-6 sm:p-8 flex flex-col gap-6">
         <div className="text-center flex flex-col gap-2">
-          <p className="text-3xl font-bold text-gray-800">
+          <h1 className="text-3xl font-bold text-gray-800">
             {formatStr(ui.results.scoreLabel, { score: result.score, total: result.total })}
-          </p>
+          </h1>
           <p
             className={`text-xl font-semibold ${result.passed ? 'text-green-600' : 'text-red-600'}`}
           >
@@ -50,7 +50,7 @@ export function ResultsModal({ result, onRetry, onNewQuiz }: ResultsModalProps) 
             <div className="flex flex-col gap-3 max-h-96 overflow-y-auto pr-1">
               {result.wrongQuestions.map(({ question, userAnswer }) => (
                 <div key={question.id} className="rounded-lg border border-gray-200 p-4">
-                  <p className="mb-1 text-xs text-gray-400">
+                  <p className="mb-1 text-xs text-gray-500">
                     {question.capitulo} · {ui.results.pageRef} {question.paginaReferencia} ·{' '}
                     {question.nivelDificuldade} · {question.tipo}
                   </p>
@@ -69,21 +69,23 @@ export function ResultsModal({ result, onRetry, onNewQuiz }: ResultsModalProps) 
           </div>
         )}
 
-        <div className="flex gap-4">
+        <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
           <button
+            type="button"
             onClick={onRetry}
-            className="flex-1 rounded-lg border-2 border-blue-600 px-4 py-3 font-semibold text-blue-600 hover:bg-blue-50 transition-colors"
+            className="flex-1 rounded-lg border-2 border-blue-600 px-4 py-3 font-semibold text-blue-600 hover:bg-blue-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
           >
             {ui.results.retryButton}
           </button>
           <button
+            type="button"
             onClick={onNewQuiz}
-            className="flex-1 rounded-lg bg-gray-700 px-4 py-3 font-semibold text-white hover:bg-gray-800 transition-colors"
+            className="flex-1 rounded-lg bg-gray-700 px-4 py-3 font-semibold text-white hover:bg-gray-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-500 focus-visible:ring-offset-2"
           >
             {ui.results.newQuizButton}
           </button>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
