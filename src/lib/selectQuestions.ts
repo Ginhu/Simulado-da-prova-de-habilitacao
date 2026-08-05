@@ -47,7 +47,7 @@ function largestRemainderQuotas(
   const quotas: Record<string, number> = {};
   exact.forEach((e) => (quotas[e.chapter] = Math.floor(e.value)));
 
-  let leftover = total - Object.values(quotas).reduce((a, b) => a + b, 0);
+  const leftover = total - Object.values(quotas).reduce((a, b) => a + b, 0);
 
   exact
     .map((e) => ({ chapter: e.chapter, remainder: e.value - Math.floor(e.value) }))
