@@ -1,7 +1,7 @@
 import type { Question } from '../types/question';
 import { QUIZ_SIZE } from './scoring';
 
-function shuffle<T>(arr: T[]): T[] {
+export function shuffleArray<T>(arr: T[]): T[] {
   const result = [...arr];
   for (let i = result.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -110,12 +110,12 @@ function sampleChapter(
   }
 
   diffKeys.forEach((d) => {
-    const pool = shuffle(byDiff[d] || []);
+    const pool = shuffleArray(byDiff[d] || []);
     selected.push(...pool.slice(0, targets[d]));
   });
 
   const usedIds = new Set(selected.map((q) => q.id));
-  const leftover = shuffle(questions.filter((q) => !usedIds.has(q.id)));
+  const leftover = shuffleArray(questions.filter((q) => !usedIds.has(q.id)));
   selected.push(...leftover.slice(0, quota - selected.length));
 
   return selected;
@@ -182,7 +182,7 @@ export function selectQuestions(bank: Question[]): Question[] {
     console.warn(
       `selectQuestions: bank has only ${bank.length} questions; returning all ${bank.length}`,
     );
-    return shuffle(bank);
+    return shuffleArray(bank);
   }
 
   const diffProp = proportions(bank, 'nivelDificuldade');
@@ -193,10 +193,10 @@ export function selectQuestions(bank: Question[]): Question[] {
 
   const selected: Question[] = [];
   for (const [chapter, questions] of Object.entries(byChapter)) {
-    selected.push(...sampleChapter(shuffle(questions), quotas[chapter], diffProp));
+    selected.push(...sampleChapter(shuffleArray(questions), quotas[chapter], diffProp));
   }
 
   correctBalance(selected, bank, diffProp, typeProp);
 
-  return shuffle(selected);
+  return shuffleArray(selected);
 }
