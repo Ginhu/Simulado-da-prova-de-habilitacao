@@ -3,6 +3,7 @@ import { LanguageProvider, useLanguage } from './lib/LanguageContext';
 import { SetupScreen } from './features/setup/SetupScreen';
 import { QuizRunner } from './features/quiz/QuizRunner';
 import { ResultsModal } from './features/results/ResultsModal';
+import { SignPreview } from './features/dev/SignPreview';
 import { selectQuestions, shuffleArray } from './lib/selectQuestions';
 import { calculateResult } from './lib/scoring';
 import type { QuizMode, QuizResult } from './lib/scoring';
@@ -57,9 +58,10 @@ function AppContent() {
 }
 
 function App() {
+  const isPreview = window.location.search.includes('preview');
   return (
     <LanguageProvider>
-      <AppContent />
+      {isPreview ? <SignPreview /> : <AppContent />}
     </LanguageProvider>
   );
 }
