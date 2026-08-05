@@ -1,0 +1,34 @@
+{
+  "setup": {
+    "title": "Simulado de Trânsito Japonês",
+    "languageLabel": "Idioma",
+    "modeLabel": "Modo de simulado",
+    "modeSimple": "Simulado Simples (95 perguntas)",
+    "modeFull": "Simulado Completo (todas as perguntas)",
+    "startButton": "Iniciar"
+  },
+  "quiz": {
+    "progress": "Pergunta {current} de {total}",
+    "trueButton": "Verdadeiro",
+    "falseButton": "Falso",
+    "prevButton": "Anterior",
+    "nextButton": "Próximo",
+    "finishButton": "Finalizar",
+    "unansweredWarning": "{count} pergunta(s) sem resposta. Finalizar mesmo assim?"
+  },
+  "results": {
+    "scoreLabel": "Resultado: {score}/{total}",
+    "passLabel": "Aprovado!",
+    "failLabel": "Reprovado",
+    "passThresholdSimple": "Aprovação: mínimo 90 acertos em 95 perguntas",
+    "passThresholdFull": "Referência: ~94,7% de acertos (equivalente à prova de 95 perguntas)",
+    "wrongAnswersHeading": "Perguntas erradas",
+    "pageRef": "Página",
+    "yourAnswer": "Sua resposta",
+    "correctAnswer": "Resposta correta",
+    "answerTrue": "Verdadeiro",
+    "answerFalse": "Falso",
+    "retryButton": "Refazer simulado",
+    "newQuizButton": "Novo simulado"
+  }
+}

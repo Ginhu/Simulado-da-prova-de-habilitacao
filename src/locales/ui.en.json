@@ -1,0 +1,34 @@
+{
+  "setup": {
+    "title": "Japanese Traffic Rules Quiz",
+    "languageLabel": "Language",
+    "modeLabel": "Quiz mode",
+    "modeSimple": "Simple Quiz (95 questions)",
+    "modeFull": "Full Quiz (all questions)",
+    "startButton": "Start"
+  },
+  "quiz": {
+    "progress": "Question {current} of {total}",
+    "trueButton": "True",
+    "falseButton": "False",
+    "prevButton": "Previous",
+    "nextButton": "Next",
+    "finishButton": "Finish",
+    "unansweredWarning": "{count} unanswered question(s). Finish anyway?"
+  },
+  "results": {
+    "scoreLabel": "Score: {score}/{total}",
+    "passLabel": "Passed!",
+    "failLabel": "Failed",
+    "passThresholdSimple": "Passing: minimum 90 correct out of 95 questions",
+    "passThresholdFull": "Reference: ~94.7% correct (equivalent to the 95-question exam)",
+    "wrongAnswersHeading": "Wrong answers",
+    "pageRef": "Page",
+    "yourAnswer": "Your answer",
+    "correctAnswer": "Correct answer",
+    "answerTrue": "True",
+    "answerFalse": "False",
+    "retryButton": "Redo quiz",
+    "newQuizButton": "New quiz"
+  }
+}
