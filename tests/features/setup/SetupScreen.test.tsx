@@ -60,4 +60,14 @@ describe('SetupScreen', () => {
     ).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /start/i })).toBeInTheDocument();
   });
+
+  it('renders a main landmark', () => {
+    renderSetup();
+    expect(screen.getByRole('main')).toBeInTheDocument();
+  });
+
+  it('Start button has type="button"', () => {
+    renderSetup();
+    expect(screen.getByRole('button', { name: /iniciar/i })).toHaveAttribute('type', 'button');
+  });
 });

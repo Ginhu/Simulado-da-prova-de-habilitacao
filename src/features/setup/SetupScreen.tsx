@@ -13,7 +13,7 @@ export function SetupScreen({ onStart }: SetupScreenProps) {
   const [mode, setMode] = useState<QuizMode>('simples');
 
   return (
-    <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
+    <main className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
       <div className="bg-white rounded-2xl shadow-md w-full max-w-sm p-8 flex flex-col gap-6">
         <h1 className="text-2xl font-bold text-gray-800 text-center">{ui.setup.title}</h1>
 
@@ -51,12 +51,13 @@ export function SetupScreen({ onStart }: SetupScreenProps) {
         </div>
 
         <button
+          type="button"
           onClick={() => onStart(mode)}
-          className="bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg py-3 transition-colors"
+          className="bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg py-3 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
         >
           {ui.setup.startButton}
         </button>
       </div>
-    </div>
+    </main>
   );
 }
