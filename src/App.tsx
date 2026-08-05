@@ -2,8 +2,10 @@ import { useState } from 'react';
 import { LanguageProvider, useLanguage } from './lib/LanguageContext';
 import { SetupScreen } from './features/setup/SetupScreen';
 import { QuizRunner } from './features/quiz/QuizRunner';
+import { ResultsModal } from './features/results/ResultsModal';
 import { selectQuestions, shuffleArray } from './lib/selectQuestions';
-import type { QuizMode } from './lib/scoring';
+import { calculateResult } from './lib/scoring';
+import type { QuizMode, QuizResult } from './lib/scoring';
 import type { Question } from './types/question';
 
 type AppScreen = 'setup' | 'quiz' | 'results';
@@ -13,17 +15,32 @@ function AppContent() {
   const [screen, setScreen] = useState<AppScreen>('setup');
   const [quizMode, setQuizMode] = useState<QuizMode>('simples');
   const [selectedQuestions, setSelectedQuestions] = useState<Question[]>([]);
+  const [quizResult, setQuizResult] = useState<QuizResult | null>(null);
+
+  function pickQuestions(mode: QuizMode): Question[] {
+    return mode === 'simples' ? selectQuestions(questions) : shuffleArray([...questions]);
+  }
 
   function handleStart(mode: QuizMode) {
-    const selected =
-      mode === 'simples' ? selectQuestions(questions) : shuffleArray([...questions]);
-    setSelectedQuestions(selected);
+    setSelectedQuestions(pickQuestions(mode));
     setQuizMode(mode);
     setScreen('quiz');
   }
 
-  function handleFinish(_answers: Map<number, boolean | null>) {
+  function handleFinish(answers: Map<number, boolean | null>) {
+    setQuizResult(calculateResult(selectedQuestions, answers, quizMode));
     setScreen('results');
+  }
+
+  function handleRetry() {
+    setSelectedQuestions(pickQuestions(quizMode));
+    setQuizResult(null);
+    setScreen('quiz');
+  }
+
+  function handleNewQuiz() {
+    setQuizResult(null);
+    setScreen('setup');
   }
 
   return (
@@ -32,10 +49,8 @@ function AppContent() {
       {screen === 'quiz' && (
         <QuizRunner questions={selectedQuestions} mode={quizMode} onFinish={handleFinish} />
       )}
-      {screen === 'results' && (
-        <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-          <p className="text-gray-600">Results coming soon (mode: {quizMode})</p>
-        </div>
+      {screen === 'results' && quizResult && (
+        <ResultsModal result={quizResult} onRetry={handleRetry} onNewQuiz={handleNewQuiz} />
       )}
     </>
   );
