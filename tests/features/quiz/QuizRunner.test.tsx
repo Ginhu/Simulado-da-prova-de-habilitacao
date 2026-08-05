@@ -136,4 +136,23 @@ describe('QuizRunner', () => {
     renderQuiz([makeQ(1, true, 'sign')]);
     expect(screen.getByTestId('sign-placeholder')).toBeInTheDocument();
   });
+
+  it('renders a main landmark', () => {
+    renderQuiz();
+    expect(screen.getByRole('main')).toBeInTheDocument();
+  });
+
+  it('progress indicator has aria-live="polite" and aria-atomic="true"', () => {
+    renderQuiz();
+    const progress = screen.getByText(/pergunta 1 de 3/i);
+    expect(progress).toHaveAttribute('aria-live', 'polite');
+    expect(progress).toHaveAttribute('aria-atomic', 'true');
+  });
+
+  it('all buttons have type="button"', () => {
+    renderQuiz();
+    screen.getAllByRole('button').forEach((btn) => {
+      expect(btn).toHaveAttribute('type', 'button');
+    });
+  });
 });
