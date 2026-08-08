@@ -21,12 +21,12 @@ describe('i18n helpers', () => {
     });
   });
 
-  it('getQuestions returns 583 questions for pt', () => {
-    expect(getQuestions('pt')).toHaveLength(583);
+  it('getQuestions returns 564 questions for pt', () => {
+    expect(getQuestions('pt')).toHaveLength(564);
   });
 
-  it('getQuestions returns 583 questions for en', () => {
-    expect(getQuestions('en')).toHaveLength(583);
+  it('getQuestions returns 564 questions for en', () => {
+    expect(getQuestions('en')).toHaveLength(564);
   });
 
   it('getUiStrings returns the pt locale object', () => {

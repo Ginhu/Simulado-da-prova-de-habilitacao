@@ -1760,26 +1760,6 @@
     "categoria": "geral"
   },
   {
-    "id": 177,
-    "capitulo": "Capítulo 8 - Acidentes, problemas mecânicos e desastres",
-    "paginaReferencia": "64",
-    "pergunta": "Em caso de problema mecânico numa rodovia de alta velocidade, deve-se colocar o equipamento de emergência (triângulo) atrás do veículo, conforme o horário do dia ou da noite.",
-    "respostaCorreta": true,
-    "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
-    "id": 178,
-    "capitulo": "Capítulo 8 - Acidentes, problemas mecânicos e desastres",
-    "paginaReferencia": "64",
-    "pergunta": "É seguro ficar dentro do veículo imobilizado na auto-estrada esperando o socorro chegar.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Facil",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
     "id": 179,
     "capitulo": "Capítulo 8 - Acidentes, problemas mecânicos e desastres",
     "paginaReferencia": "65",
@@ -1844,16 +1824,6 @@
     "capitulo": "Capítulo 8 - Acidentes, problemas mecânicos e desastres",
     "paginaReferencia": "67",
     "pergunta": "Em caso de ataque armado com controle de tráfego, o trânsito pode ser limitado apenas aos veículos de emergência, conforme o código de medidas de proteção do povo.",
-    "respostaCorreta": true,
-    "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
-    "id": 186,
-    "capitulo": "Capítulo 9 - Obrigações do proprietário/usuário do veículo",
-    "paginaReferencia": "68",
-    "pergunta": "O proprietário do veículo deve garantir um lugar para estacionar ou guardar o veículo, que não seja a via pública, dentro do raio de 2 km da residência ou da base de uso.",
     "respostaCorreta": true,
     "nivelDificuldade": "Medio",
     "tipo": "Padrao",
@@ -2280,16 +2250,6 @@
     "categoria": "geral"
   },
   {
-    "id": 229,
-    "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
-    "paginaReferencia": "31",
-    "pergunta": "É permitido usar a buzina livremente e sem necessidade, em qualquer trecho da via, mesmo sem sinalização exigindo seu uso.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Pegadinha",
-    "categoria": "geral"
-  },
-  {
     "id": 230,
     "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
     "paginaReferencia": "32",
@@ -2365,16 +2325,6 @@
     "paginaReferencia": "47",
     "pergunta": "À noite, ao aproximar-se de um cruzamento ou curva de baixa visibilidade, recomenda-se mudar para luz alta ou piscar o farol antecipadamente para avisar outros motoristas e pedestres.",
     "respostaCorreta": true,
-    "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
-    "id": 238,
-    "capitulo": "Capítulo 4 - Quando dirigir em locais perigosos",
-    "paginaReferencia": "48",
-    "pergunta": "É recomendável, em dias de chuva, dirigir mantendo a mesma distância de seguimento usada em dias de sol.",
-    "respostaCorreta": false,
     "nivelDificuldade": "Medio",
     "tipo": "Padrao",
     "categoria": "geral"
@@ -2470,32 +2420,12 @@
     "categoria": "geral"
   },
   {
-    "id": 248,
-    "capitulo": "Capítulo 6 - Método de dirigir motos",
-    "paginaReferencia": "59",
-    "pergunta": "Na conversão direta à direita (sem 2 etapas), o motociclista deve se posicionar com antecedência ao centro da via antes de cruzar o centro do cruzamento em baixa velocidade.",
-    "respostaCorreta": true,
-    "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
     "id": 249,
     "capitulo": "Capítulo 6 - Método de dirigir motos",
     "paginaReferencia": "60",
     "pergunta": "Ao usar o freio dianteiro em pavimento seco, recomenda-se aplicá-lo gradualmente; em pavimento escorregadio, recomenda-se usar o freio traseiro gradualmente.",
     "respostaCorreta": true,
     "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
-    "id": 250,
-    "capitulo": "Capítulo 7 - Motorista de veículo de passageiro / motorista substituto",
-    "paginaReferencia": "61",
-    "pergunta": "É permitido ao motorista de veículo de passageiro fazer freadas e saídas bruscas, desde que avise os passageiros com antecedência.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Dificil",
     "tipo": "Padrao",
     "categoria": "geral"
   },
@@ -2830,26 +2760,6 @@
     "categoria": "geral"
   },
   {
-    "id": 284,
-    "capitulo": "Capítulo 2 - Antes de dirigir o automóvel",
-    "paginaReferencia": "12",
-    "pergunta": "A pessoa portadora da Carteira de Habilitação Provisória deve estar acompanhada por alguém que tenha capacidade e mais de 3 anos de experiência com a Carteira de Habilitação de Categoria 2 apropriada, ao sair às vias públicas para treinar.",
-    "respostaCorreta": true,
-    "nivelDificuldade": "Dificil",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
-    "id": 285,
-    "capitulo": "Capítulo 2 - Antes de dirigir o automóvel",
-    "paginaReferencia": "13",
-    "pergunta": "Para rebocar um veículo com peso total superior a 750 kg, é necessário, além da carteira correspondente ao veículo, ser portador da Carteira de Habilitação de unidade tratora (rebocador).",
-    "respostaCorreta": true,
-    "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
     "id": 286,
     "capitulo": "Capítulo 2 - Antes de dirigir o automóvel",
     "paginaReferencia": "14",
@@ -3006,16 +2916,6 @@
     "pergunta": "Nas vias com 3 pistas ou mais na mesma direção, o veículo de velocidade lenta deve transitar na pista da extrema esquerda, e os veículos mais rápidos devem transitar nas pistas restantes, por ordem de velocidade, da esquerda para a direita.",
     "respostaCorreta": true,
     "nivelDificuldade": "Dificil",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
-    "id": 302,
-    "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
-    "paginaReferencia": "24",
-    "pergunta": "É proibido mudar de pista a cada momento, excedendo a pista da direita ou sobre a linha de divisão de fluxo, pois isso pode causar acidente de trânsito.",
-    "respostaCorreta": true,
-    "nivelDificuldade": "Medio",
     "tipo": "Padrao",
     "categoria": "geral"
   },
@@ -3440,16 +3340,6 @@
     "categoria": "geral"
   },
   {
-    "id": 345,
-    "capitulo": "Capítulo 8 - Acidentes, problemas mecânicos e desastres",
-    "paginaReferencia": "65",
-    "pergunta": "A informação de emergência de terremoto somente é anunciada quando a escala prevista do terremoto for exatamente 7 graus.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
     "id": 346,
     "capitulo": "Capítulo 9 - Obrigações do proprietário/usuário do veículo",
     "paginaReferencia": "68",
@@ -3560,16 +3450,6 @@
     "categoria": "geral"
   },
   {
-    "id": 357,
-    "capitulo": "Capítulo 2 - Antes de dirigir o automóvel",
-    "paginaReferencia": "10",
-    "pergunta": "Os motoristas com 70 anos ou mais são obrigados por lei, sem exceção, a colocar o Símbolo do Idoso no automóvel, sob pena de multa.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
     "id": 358,
     "capitulo": "Capítulo 2 - Antes de dirigir o automóvel",
     "paginaReferencia": "11",
@@ -3610,26 +3490,6 @@
     "categoria": "geral"
   },
   {
-    "id": 362,
-    "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
-    "paginaReferencia": "31",
-    "pergunta": "Numa via onde o lado em que se transita está marcado com linha seccionada branca, mas o lado oposto tem linha contínua amarela, é permitido mudar de pista cruzando para o lado oposto sempre que estiver seguro.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Pegadinha",
-    "categoria": "geral"
-  },
-  {
-    "id": 363,
-    "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
-    "paginaReferencia": "33",
-    "pergunta": "Ainda que a via por onde se transita seja preferencial, é proibido, em regra, ultrapassar dentro de 30 m antes de um cruzamento, exceto justamente nesse caso de via preferencial.",
-    "respostaCorreta": true,
-    "nivelDificuldade": "Dificil",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
     "id": 364,
     "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
     "paginaReferencia": "37",
@@ -3660,16 +3520,6 @@
     "categoria": "geral"
   },
   {
-    "id": 367,
-    "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
-    "paginaReferencia": "43",
-    "pergunta": "Num veículo automático, é seguro engrenar a marcha \"D\" ou \"R\" sem antes pisar completamente no pedal do freio, desde que o motorista esteja atento.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Dificil",
-    "tipo": "Padrao",
-    "categoria": "geral"
-  },
-  {
     "id": 368,
     "capitulo": "Capítulo 3 - Forma de dirigir o automóvel",
     "paginaReferencia": "43",
@@ -3684,26 +3534,6 @@
     "capitulo": "Capítulo 4 - Quando dirigir em locais perigosos",
     "paginaReferencia": "44",
     "pergunta": "Depois que um trem passa por uma passagem de nível, pode-se presumir com segurança que nenhum outro trem se aproximará imediatamente, nem pelo mesmo sentido nem pelo oposto.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Pegadinha",
-    "categoria": "geral"
-  },
-  {
-    "id": 370,
-    "capitulo": "Capítulo 4 - Quando dirigir em locais perigosos",
-    "paginaReferencia": "46",
-    "pergunta": "Numa via de montanha com abismo de um lado, é o veículo que vem do lado da montanha que deve sempre parar e ceder passagem ao veículo que transita pelo lado do abismo.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Pegadinha",
-    "categoria": "geral"
-  },
-  {
-    "id": 371,
-    "capitulo": "Capítulo 4 - Quando dirigir em locais perigosos",
-    "paginaReferencia": "48",
-    "pergunta": "Em vias urbanas com alto fluxo de circulação, deve-se sempre usar a luz alta dos faróis, independentemente da existência de veículos vindo em sentido contrário.",
     "respostaCorreta": false,
     "nivelDificuldade": "Medio",
     "tipo": "Pegadinha",
@@ -3800,16 +3630,6 @@
     "categoria": "geral"
   },
   {
-    "id": 381,
-    "capitulo": "Capítulo 8 - Acidentes, problemas mecânicos e desastres",
-    "paginaReferencia": "66",
-    "pergunta": "Após um grande terremoto, mesmo estando fora do veículo, é sempre preferível nunca utilizar o carro para se refugiar, mesmo em caso de Tsunami sem qualquer outra alternativa de fuga.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Pegadinha",
-    "categoria": "geral"
-  },
-  {
     "id": 382,
     "capitulo": "Capítulo 9 - Obrigações do proprietário/usuário do veículo",
     "paginaReferencia": "69",
@@ -3858,16 +3678,6 @@
     "nivelDificuldade": "Medio",
     "tipo": "Padrao",
     "categoria": "sign"
-  },
-  {
-    "id": 387,
-    "capitulo": "Folha Anexa - Sinalização vertical, horizontal, sinais e tipos de veículos",
-    "paginaReferencia": "70",
-    "pergunta": "As indicações dos policiais e guardas de trânsito, quando realizadas por gestos ou lanterna, sempre coincidem exatamente com a sinalização semafórica do local, nunca havendo conflito.",
-    "respostaCorreta": false,
-    "nivelDificuldade": "Medio",
-    "tipo": "Pegadinha",
-    "categoria": "geral"
   },
   {
     "id": 388,
