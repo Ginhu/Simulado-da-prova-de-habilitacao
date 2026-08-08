@@ -5,3 +5,5 @@ dist/
 *.local
 .DS_Store
 *.tsbuildinfo
+*.csv
+wikimedia_commons_signs.json
