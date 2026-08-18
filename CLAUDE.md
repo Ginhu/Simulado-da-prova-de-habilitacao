@@ -6,9 +6,9 @@ mudar.
 
 ## Visão geral do projeto
 
-Aplicação web de simulado (mock test) para a prova de regras de trânsito do Japão,
-no formato Verdadeiro/Falso. Roda inteiramente no front-end (sem backend), com dois
-modos de simulado e suporte a três idiomas.
+Aplicação web de simulado (mock test) para a prova de regras de trânsito do Japão.
+Roda inteiramente no front-end (sem backend), com dois modos de simulado e suporte
+a três idiomas.
 
 - **Simulado Simples**: 95 perguntas sorteadas a cada tentativa, balanceadas por
   dificuldade e tipo, replicando o formato da prova real (aprovação com 90/95 acertos).
@@ -31,13 +31,14 @@ Tudo é estático: os dados de perguntas são arquivos JSON versionados no próp
 Comandos esperados no `package.json` (crie-os já no scaffold inicial):
 
 ```bash
-npm run dev        # ambiente de desenvolvimento
-npm run build       # build de produção
-npm run preview     # servir o build localmente
-npm run lint         # eslint
-npm run format       # prettier --write
-npm run test          # vitest
-npm run test:watch    # vitest em watch mode
+npm run dev             # ambiente de desenvolvimento
+npm run build            # build de produção
+npm run preview          # servir o build localmente
+npm run lint              # eslint
+npm run format            # prettier --write
+npm run test               # vitest
+npm run test:watch         # vitest em watch mode
+npm run generate-data      # regenera questions.pt.json e questions.en.json
 ```
 
 Nenhuma tarefa é considerada concluída se `npm run lint` e `npm run test` não
@@ -81,78 +82,96 @@ um componente.
 
 ## Modelo de dados
 
-Cada pergunta, em qualquer um dos três arquivos de idioma, segue este formato:
+O banco usa uma união discriminada em `categoria`. `src/types/question.ts` exporta:
 
 ```ts
-interface Question {
+type DifficultyLevel = 'Facil' | 'Medio' | 'Dificil';
+type QuestionType = 'Padrao' | 'Pegadinha';
+
+interface GeralQuestion {
   id: number;
-  capitulo: string;              // nome do capítulo, já traduzido no idioma do arquivo
-  paginaReferencia: string;      // página do livreto original — não é texto livre, não traduzir
-  pergunta: string;               // enunciado, já traduzido no idioma do arquivo
-  respostaCorreta: boolean;       // true = afirmação verdadeira. Idêntico nos 3 arquivos.
-  nivelDificuldade: 'Facil' | 'Medio' | 'Dificil'; // idêntico nos 3 arquivos
-  tipo: 'Padrao' | 'Pegadinha';                     // idêntico nos 3 arquivos
-  categoria: 'sign' | 'geral';                      // idêntico nos 3 arquivos, não traduzir
+  categoria: 'geral';
+  capitulo: string;            // traduzido no idioma do arquivo
+  paginaReferencia: string;    // página do livreto — não traduzir
+  pergunta: string;            // traduzido no idioma do arquivo
+  respostaCorreta: boolean;    // idêntico nos 3 arquivos
+  nivelDificuldade: DifficultyLevel;
+  tipo: QuestionType;
 }
+
+interface SignQuestion {
+  id: number;                  // sempre > 10000 (offset para evitar colisão com IDs geral)
+  categoria: 'sign';
+  capitulo: string;            // traduzido no idioma do arquivo
+  paginaReferencia: string;    // vazio ('') para perguntas de sinalização
+  pergunta: string;            // traduzido no idioma do arquivo
+  imageUrl: string;            // URL da imagem (local ou remota) — igual nos 3 arquivos
+  alternativas: string[];      // 3 alternativas, traduzidas no idioma do arquivo
+  respostaCorretaIndex: number; // índice da alternativa correta — idêntico nos 3 arquivos
+  nivelDificuldade: DifficultyLevel;
+  tipo: QuestionType;
+}
+
+type Question = GeralQuestion | SignQuestion;
 ```
 
-`categoria: 'sign'` marca perguntas que se referem a uma placa ou marcação
-específica do anexo de sinalização (ex.: "a placa X significa Y"). Essas perguntas
-devem ter uma imagem correspondente exibida na UI (ver seção "Imagens de placas"
-abaixo). Todas as demais perguntas usam `categoria: 'geral'` e não têm imagem
-associada. Hoje, 210 das ~583 perguntas do banco são `sign`; esse número cresce se
-mais perguntas de sinalização forem adicionadas — não hardcode a contagem em lugar
-nenhum do código.
+**Perguntas `geral`** são Verdadeiro/Falso — o quiz exibe dois botões (V/F) e a
+resposta do usuário é `boolean`. Fontem: `mock_test_regras_transito.json`.
+
+**Perguntas `sign`** são múltipla escolha com 3 alternativas — o quiz exibe a
+imagem da placa acima do enunciado e 3 botões de alternativa; a resposta do usuário
+é o índice selecionado (`number`). Fonte: `signs_questions.json`. IDs começam em
+10001 (offset +10000 para não colidir com IDs geral, que chegam a ~583).
+
+**Não hardcode contagens** de nenhum dos dois grupos — ambos crescem com o tempo.
+
+### Geração dos arquivos de dados
+
+`scripts/generate-data.mjs` (executado com `npm run generate-data`) combina as duas
+fontes e produz `src/data/questions.pt.json` e `src/data/questions.en.json`:
+
+- Lê `mock_test_regras_transito.json` (filtra `categoria === 'geral'`)
+- Lê o `questions.en.json` existente para traduções EN das perguntas geral (por ID)
+- Lê `signs_questions.json` para as perguntas de sinalização (todas as entradas)
+- Normaliza enums acentuados: `Fácil→Facil`, `Médio→Medio`, `Difícil→Dificil`, `Padrão→Padrao`
+- Aplica o mesmo embaralhamento de alternativas em PT e EN, garantindo que
+  `respostaCorretaIndex` seja idêntico nos dois arquivos
+- Perguntas geral sem tradução EN são ignoradas com `console.warn`
 
 ## Imagens de placas (perguntas `categoria: 'sign'`)
 
-Cada pergunta com `categoria: 'sign'` precisa de uma imagem ilustrando a placa ou
-marcação a que ela se refere, exibida acima do enunciado na tela do quiz.
+Cada pergunta `sign` traz o campo `imageUrl` diretamente no JSON gerado. O quiz lê
+`question.imageUrl` — não há lookup separado em tempo de execução. A imagem é exibida
+acima do enunciado e das alternativas.
 
-- Cada placa pode ser resolvida de **duas formas**, à escolha de quem estiver
-  adicionando a imagem — não é preciso escolher uma abordagem única para o projeto
-  inteiro:
-  1. **Arquivo local**: salvar o SVG (ou PNG) em `src/assets/signs/{id}.svg` e deixar
-     o componente importá-lo automaticamente a partir do `id`.
-  2. **Link direto para o Wikimedia Commons**: usar a URL da imagem diretamente como
-     `src` de um `<img>`, sem baixar nada.
-- O mapeamento de cada pergunta para sua imagem (local ou remota) vive num único
-  arquivo, `src/assets/signs/index.ts`, como `Record<number, string>`: se o valor
-  começar com `http`, o componente trata como URL remota; caso contrário, trata como
-  caminho de arquivo local dentro de `src/assets/signs/`. Isso permite misturar as
-  duas abordagens livremente enquanto as imagens vão sendo adicionadas aos poucos.
-- **Atenção ao usar link direto do Commons**: a URL da página do arquivo (o formato
-  `https://commons.wikimedia.org/wiki/File:Nome_do_arquivo.svg` — que é o formato
-  usado na planilha de checklist e nas confirmações feitas até agora) é uma página
-  HTML, não a imagem em si, e não funciona dentro de um `<img src>`. Para link direto
-  utilizável, use o redirecionamento estável do Commons trocando `/wiki/File:` por
-  `/wiki/Special:FilePath/`, por exemplo:
-  `https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_303.svg`.
-  Esse redirecionamento sempre aponta para a versão atual do arquivo, mesmo que ele
-  seja re-enviado no futuro.
-- Trade-off a documentar no PR de cada imagem adicionada por link direto: isso
-  introduz uma dependência de rede específica para aquela pergunta (o app deixa de
-  funcionar 100% offline para ela); arquivo local não tem esse problema, mas dá mais
-  trabalho no momento de adicionar. Se o app precisar funcionar totalmente offline no
-  futuro, isso é motivo para migrar as URLs remotas para arquivos locais — registre
-  esse débito técnico quando ele existir, não deixe implícito.
-- Se um link direto do Commons falhar ao carregar (arquivo renomeado, indisponível
-  etc.), o componente deve cair no mesmo placeholder neutro usado para perguntas sem
-  imagem (`onError` da tag `<img>`), nunca quebrar a tela.
-- Como as imagens são as mesmas independentemente do idioma exibido, elas **não**
-  entram nos arquivos `questions.pt/en/tl.json` — ficam fora do conteúdo traduzido,
-  associadas só pelo `id`.
-- Nem toda pergunta `sign` corresponde a uma placa 100% oficial/exata do livreto
-  (algumas descrevem a categoria/formato de um grupo de placas, não uma placa única);
-  ao produzir a imagem, priorize clareza da forma/cor/símbolo descrito no enunciado
-  em vez de tentar reproduzir com exatidão fotográfica a arte original do livreto.
-- Se uma pergunta `sign` ainda não tiver imagem pronta, o componente deve exibir um
-  placeholder neutro (ex.: ícone genérico de "sinalização") em vez de quebrar — nunca
-  deixe a ausência de uma imagem impedir o carregamento do quiz. **Trate isso como o
-  estado normal no início do projeto, não como uma exceção rara**: na prática, a
-  maioria das perguntas `sign` provavelmente vai começar sem imagem e ser preenchida
-  aos poucos. Nenhuma branch de UI deve ficar bloqueada esperando o conjunto completo
-  de imagens.
+**Onde `imageUrl` é definido:** no arquivo-fonte `signs_questions.json`, campo
+`reference`, por entrada. O `generate-data.mjs` copia esse valor para `imageUrl` em
+ambos os arquivos de idioma (PT e EN). Para adicionar ou corrigir a imagem de uma
+pergunta, edite `signs_questions.json` e re-execute `npm run generate-data`.
+
+**Formas válidas para `reference`:**
+
+1. **Link direto para o Wikimedia Commons** — use o redirecionamento estável:
+   `https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_303.svg`
+   (troque `/wiki/File:` por `/wiki/Special:FilePath/`). A URL de página HTML do Commons
+   (`/wiki/File:...`) não funciona em `<img src>`.
+   Trade-off: introduz dependência de rede; o app deixa de funcionar 100% offline para
+   essa pergunta. Se offline total for requisito futuro, migre para arquivo local.
+
+2. **Arquivo local** — salve o SVG/PNG em `src/assets/signs/` e coloque o nome do
+   arquivo em `reference` (ex.: `"b1.png"`). O componente resolve via `import.meta.glob`
+   em tempo de build.
+
+Se `imageUrl` estiver vazio ou a imagem falhar ao carregar (`onError`), o componente
+exibe um placeholder neutro — nunca quebra a tela. Trate imagens ausentes como o
+estado normal; o placeholder é o estado padrão até que a imagem seja adicionada.
+
+`src/assets/signs/index.ts` existe apenas para a ferramenta de dev (`SignPreview`);
+o quiz principal não o usa.
+
+Nem toda pergunta `sign` corresponde a uma placa única e exata do livreto (algumas
+descrevem um grupo de placas). Ao produzir a imagem, priorize clareza da
+forma/cor/símbolo descrito no enunciado em vez de exatidão fotográfica.
 
 ### Fonte das imagens de placas
 
@@ -173,33 +192,28 @@ obra comercial protegida). Fontes recomendadas, em ordem de praticidade:
 3. **e-Gov** (`laws.e-gov.go.jp/law/335M50004002003/`) — o texto legal em si, com o
    anexo (別表) que define cada placa; a fonte primária, caso as duas acima não bastem.
 
-Existe uma planilha de trabalho (`checklist_placas_para_imagens.csv`) mapeando cada
-pergunta `sign` a uma sugestão de busca e, quando já confirmado, o arquivo exato do
-Commons. Ela deve ser versionada em `docs/checklist-placas-para-imagens.csv` — trate-a
-como o índice de progresso do sourcing de imagens, não como algo descartável. Ao
-adicionar uma imagem em `src/assets/signs/`, atualize a linha correspondente nessa
-planilha.
-
 **Regra importante**: nunca adicione a uma pergunta `sign` uma imagem cujo arquivo do
 Commons não tenha sido conferido de fato (abrindo a página do arquivo e confirmando
 que ele representa a placa certa). Um nome de arquivo "parecido" ou um número de placa
 assumido por padrão sem checar não é confirmação — o custo de uma imagem errada num
 app de estudo para prova é maior do que o de deixar o placeholder temporariamente.
 
-Os três arquivos (`questions.pt.json`, `questions.en.json`, `questions.tl.json`) têm
-sempre o mesmo número de itens, na mesma ordem, com o mesmo `id`. Apenas `capitulo` e
-`pergunta` mudam de texto entre eles. **Nunca gere um arquivo de idioma em que um `id`
-tenha `respostaCorreta` diferente dos outros dois — isso é um bug crítico de dados.**
+Os arquivos de idioma (`questions.pt.json`, `questions.en.json`) têm sempre o mesmo
+número de itens, na mesma ordem, com o mesmo `id`. Campos que variam por idioma:
+`capitulo`, `pergunta`, e `alternativas` (para perguntas `sign`). Campos idênticos
+em todos os arquivos: `id`, `categoria`, `respostaCorreta` / `respostaCorretaIndex`,
+`nivelDificuldade`, `tipo`, `imageUrl`, `paginaReferencia`.
+
+**Invariante crítica de dados**: nunca gere um arquivo de idioma em que um `id` tenha
+`respostaCorreta` (geral) ou `respostaCorretaIndex` (sign) diferente dos demais — isso
+é um bug crítico que inverte respostas sem aviso.
 
 **Normalização obrigatória na ingestão**: o JSON de origem (`mock_test_regras_transito.json`)
 usa `resposta: "Verdadeiro" | "Falso"` e valores acentuados em `nivel_dificuldade`
-(`"Fácil"`, `"Médio"`, `"Difícil"`) e `tipo` (`"Padrão"`, `"Pegadinha"`). Na branch
-`feat/data-model-and-seed`, converta tudo para o formato acima: `respostaCorreta`
-como boolean e os enums **sem acento** (`'Facil' | 'Medio' | 'Dificil'`,
-`'Padrao' | 'Pegadinha'`) — isso evita problemas de encoding/comparação de string no
-código. Os acentos continuam existindo normalmente no texto livre (`pergunta`,
-`capitulo`) e em qualquer rótulo exibido na UI; a remoção é só para os valores de enum
-internos.
+(`"Fácil"`, `"Médio"`, `"Difícil"`) e `tipo` (`"Padrão"`, `"Pegadinha"`). O script
+converte tudo: `respostaCorreta` como boolean e enums **sem acento** (`'Facil'`,
+`'Medio'`, `'Dificil'`, `'Padrao'`, `'Pegadinha'`). Os acentos continuam no texto
+livre (`pergunta`, `capitulo`) e nos rótulos de UI.
 
 ### Cuidado com tradução
 
@@ -255,7 +269,16 @@ idioma selecionado e o usa por completo.
 
 ## Regras de pontuação e aprovação (`src/lib/scoring.ts`)
 
-- Pergunta sem resposta conta como errada.
+```ts
+type UserAnswer = boolean | number | null;
+// boolean → resposta V/F de pergunta geral
+// number  → índice da alternativa selecionada em pergunta sign
+// null    → sem resposta
+```
+
+- Pergunta sem resposta (`null`) conta como errada.
+- Acerto de pergunta `geral`: `userAnswer === question.respostaCorreta`
+- Acerto de pergunta `sign`: `userAnswer === question.respostaCorretaIndex`
 - Aprovação no Simulado Simples: **mínimo de 90 acertos em 95** (≈94,7%).
 - No Simulado Completo, aplicar o mesmo corte percentual (~94,7%) como referência
   equivalente, deixando explícito na UI que o corte oficial (90/95) é da prova real
@@ -266,9 +289,10 @@ idioma selecionado e o usa por completo.
 ## Fluxo de telas
 
 1. **Setup**: escolha de idioma + escolha de modo (Simples/Completo) → botão iniciar.
-2. **Quiz**: uma pergunta por vez, indicador de progresso, navegação para
-   frente/trás, botões Verdadeiro/Falso traduzidos, botão de finalizar (com aviso se
-   houver perguntas em branco).
+2. **Quiz**: uma pergunta por vez, indicador de progresso, navegação frente/trás,
+   botão de finalizar (com aviso se houver perguntas em branco).
+   - Perguntas `geral`: botões Verdadeiro/Falso.
+   - Perguntas `sign`: imagem da placa acima do enunciado + 3 botões de alternativa.
 3. **Results (modal)**: pontuação, selo aprovado/reprovado, lista de erros com
    referência de página, botões "Refazer" (novo sorteio) e "Novo simulado" (volta ao
    Setup).

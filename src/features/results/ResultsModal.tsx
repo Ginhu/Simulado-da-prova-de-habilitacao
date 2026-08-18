@@ -1,5 +1,6 @@
 import { useLanguage } from '../../lib/LanguageContext';
 import type { QuizResult, UserAnswer } from '../../lib/scoring';
+import type { Question } from '../../types/question';
 
 interface ResultsModalProps {
   result: QuizResult;
@@ -14,10 +15,22 @@ function formatStr(template: string, vars: Record<string, string | number>): str
 export function ResultsModal({ result, onRetry, onNewQuiz }: ResultsModalProps) {
   const { ui } = useLanguage();
 
-  function displayAnswer(answer: UserAnswer): string {
-    if (answer === true) return ui.results.answerTrue;
-    if (answer === false) return ui.results.answerFalse;
+  function getAnswerText(question: Question, answer: UserAnswer): string {
+    if (answer === null || answer === undefined) return '—';
+    if (question.categoria === 'geral') {
+      return answer === true ? ui.results.answerTrue : ui.results.answerFalse;
+    }
+    if (typeof answer === 'number' && answer >= 0 && answer < question.alternativas.length) {
+      return question.alternativas[answer];
+    }
     return '—';
+  }
+
+  function getCorrectText(question: Question): string {
+    if (question.categoria === 'geral') {
+      return question.respostaCorreta ? ui.results.answerTrue : ui.results.answerFalse;
+    }
+    return question.alternativas[question.respostaCorretaIndex];
   }
 
   return (
@@ -48,19 +61,18 @@ export function ResultsModal({ result, onRetry, onNewQuiz }: ResultsModalProps) 
               {result.wrongQuestions.map(({ question, userAnswer }) => (
                 <div key={question.id} className="rounded-lg border border-gray-200 p-4">
                   <p className="mb-1 text-xs text-gray-500">
-                    {question.capitulo} · {ui.results.pageRef} {question.paginaReferencia} ·{' '}
-                    {question.nivelDificuldade} · {question.tipo}
+                    {question.capitulo}
+                    {question.paginaReferencia &&
+                      ` · ${ui.results.pageRef} ${question.paginaReferencia}`}
+                    {` · ${question.nivelDificuldade} · ${question.tipo}`}
                   </p>
                   <p className="mb-2 text-sm text-gray-700">{question.pergunta}</p>
-                  <div className="flex gap-6 text-sm">
+                  <div className="flex flex-col gap-1 text-sm sm:flex-row sm:gap-6">
                     <span className="text-red-600">
-                      {ui.results.yourAnswer}: {displayAnswer(userAnswer)}
+                      {ui.results.yourAnswer}: {getAnswerText(question, userAnswer)}
                     </span>
                     <span className="text-green-600">
-                      {ui.results.correctAnswer}:{' '}
-                      {question.categoria === 'geral'
-                        ? displayAnswer(question.respostaCorreta)
-                        : '—'}
+                      {ui.results.correctAnswer}: {getCorrectText(question)}
                     </span>
                   </div>
                 </div>

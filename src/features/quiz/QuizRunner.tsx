@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { useLanguage } from '../../lib/LanguageContext';
-import signImages from '../../assets/signs/index';
-import type { Question } from '../../types/question';
+import type { Question, SignQuestion } from '../../types/question';
 import type { QuizMode, UserAnswer } from '../../lib/scoring';
 
 interface QuizRunnerProps {
@@ -14,11 +13,10 @@ function formatStr(template: string, vars: Record<string, string | number>): str
   return Object.entries(vars).reduce((s, [k, v]) => s.replace(`{${k}}`, String(v)), template);
 }
 
-function SignImage({ id }: { id: number }) {
+function SignImage({ imageUrl }: { imageUrl: string }) {
   const [failed, setFailed] = useState(false);
-  const src = signImages[id];
 
-  if (!src || failed) {
+  if (failed) {
     return (
       <div
         data-testid="sign-placeholder"
@@ -32,11 +30,42 @@ function SignImage({ id }: { id: number }) {
 
   return (
     <img
-      src={src}
+      data-testid="sign-image"
+      src={imageUrl}
       alt=""
       onError={() => setFailed(true)}
       className="mx-auto max-h-32 object-contain"
     />
+  );
+}
+
+function SignAlternatives({
+  question,
+  selected,
+  onSelect,
+}: {
+  question: SignQuestion;
+  selected: UserAnswer;
+  onSelect: (i: number) => void;
+}) {
+  return (
+    <div className="flex flex-col gap-2">
+      {question.alternativas.map((alt, i) => (
+        <button
+          key={i}
+          type="button"
+          onClick={() => onSelect(i)}
+          aria-pressed={selected === i}
+          className={`w-full rounded-lg border-2 px-4 py-3 text-left text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${
+            selected === i
+              ? 'border-blue-500 bg-blue-50 text-blue-700'
+              : 'border-gray-200 bg-white text-gray-700 hover:bg-gray-50'
+          }`}
+        >
+          {alt}
+        </button>
+      ))}
+    </div>
   );
 }
 
@@ -49,7 +78,7 @@ export function QuizRunner({ questions, onFinish }: QuizRunnerProps) {
   const isFirst = currentIndex === 0;
   const isLast = currentIndex === questions.length - 1;
 
-  function handleAnswer(value: boolean) {
+  function recordAnswer(value: boolean | number) {
     setAnswers((prev) => new Map(prev).set(question.id, value));
   }
 
@@ -69,36 +98,44 @@ export function QuizRunner({ questions, onFinish }: QuizRunnerProps) {
           {formatStr(ui.quiz.progress, { current: currentIndex + 1, total: questions.length })}
         </p>
 
-        {question.categoria === 'sign' && <SignImage id={question.id} />}
+        {question.categoria === 'sign' && <SignImage imageUrl={question.imageUrl} />}
 
         <h1 className="text-lg font-medium text-gray-800 text-center">{question.pergunta}</h1>
 
-        <div className="flex gap-4">
-          <button
-            type="button"
-            onClick={() => handleAnswer(true)}
-            aria-pressed={answers.get(question.id) === true}
-            className={`flex-1 rounded-lg border-2 py-3 font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${
-              answers.get(question.id) === true
-                ? 'border-green-500 bg-green-50 text-green-700'
-                : 'border-gray-200 bg-white text-gray-700 hover:bg-gray-50'
-            }`}
-          >
-            {ui.quiz.trueButton}
-          </button>
-          <button
-            type="button"
-            onClick={() => handleAnswer(false)}
-            aria-pressed={answers.get(question.id) === false}
-            className={`flex-1 rounded-lg border-2 py-3 font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${
-              answers.get(question.id) === false
-                ? 'border-red-500 bg-red-50 text-red-700'
-                : 'border-gray-200 bg-white text-gray-700 hover:bg-gray-50'
-            }`}
-          >
-            {ui.quiz.falseButton}
-          </button>
-        </div>
+        {question.categoria === 'sign' ? (
+          <SignAlternatives
+            question={question}
+            selected={answers.get(question.id) ?? null}
+            onSelect={recordAnswer}
+          />
+        ) : (
+          <div className="flex gap-4">
+            <button
+              type="button"
+              onClick={() => recordAnswer(true)}
+              aria-pressed={answers.get(question.id) === true}
+              className={`flex-1 rounded-lg border-2 py-3 font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${
+                answers.get(question.id) === true
+                  ? 'border-green-500 bg-green-50 text-green-700'
+                  : 'border-gray-200 bg-white text-gray-700 hover:bg-gray-50'
+              }`}
+            >
+              {ui.quiz.trueButton}
+            </button>
+            <button
+              type="button"
+              onClick={() => recordAnswer(false)}
+              aria-pressed={answers.get(question.id) === false}
+              className={`flex-1 rounded-lg border-2 py-3 font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${
+                answers.get(question.id) === false
+                  ? 'border-red-500 bg-red-50 text-red-700'
+                  : 'border-gray-200 bg-white text-gray-700 hover:bg-gray-50'
+              }`}
+            >
+              {ui.quiz.falseButton}
+            </button>
+          </div>
+        )}
 
         <div className="flex items-center justify-between">
           <button
