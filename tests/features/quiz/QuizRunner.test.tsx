@@ -3,7 +3,7 @@ import { describe, it, expect, vi } from 'vitest';
 import { LanguageProvider } from '../../../src/lib/LanguageContext';
 import { QuizRunner } from '../../../src/features/quiz/QuizRunner';
 import type { GeralQuestion, SignQuestion, Question } from '../../../src/types/question';
-import type { QuizMode } from '../../../src/lib/scoring';
+import type { QuizMode, UserAnswer } from '../../../src/lib/scoring';
 
 function makeGeralQ(id: number, correct: boolean): GeralQuestion {
   return {
@@ -47,7 +47,7 @@ function renderQuiz(
   );
 }
 
-describe('QuizRunner', () => {
+describe('QuizRunner — geral questions', () => {
   it('renders progress for first question', () => {
     renderQuiz();
     expect(screen.getByText(/pergunta 1 de 3/i)).toBeInTheDocument();
@@ -124,14 +124,14 @@ describe('QuizRunner', () => {
     vi.unstubAllGlobals();
   });
 
-  it('calls onFinish with correct answers map when user confirms', () => {
+  it('calls onFinish with boolean answers map', () => {
     const onFinish = vi.fn();
     vi.stubGlobal('confirm', () => true);
     renderQuiz(THREE_QS, 'simples', onFinish);
     fireEvent.click(screen.getByRole('button', { name: /verdadeiro/i }));
     fireEvent.click(screen.getByRole('button', { name: /finalizar/i }));
     expect(onFinish).toHaveBeenCalledOnce();
-    const answers = onFinish.mock.calls[0][0] as Map<number, boolean | null>;
+    const answers = onFinish.mock.calls[0][0] as Map<number, UserAnswer>;
     expect(answers.get(1)).toBe(true);
     vi.unstubAllGlobals();
   });
@@ -146,12 +146,73 @@ describe('QuizRunner', () => {
     expect(onFinish).toHaveBeenCalledOnce();
     confirmSpy.mockRestore();
   });
+});
 
-  it('sign question shows placeholder when image fails to load', () => {
+describe('QuizRunner — sign questions', () => {
+  it('renders image with the question imageUrl', () => {
+    const q = makeSignQ(10001);
+    renderQuiz([q]);
+    expect(screen.getByTestId('sign-image')).toHaveAttribute('src', q.imageUrl);
+  });
+
+  it('shows placeholder when image fails to load', () => {
     renderQuiz([makeSignQ(10001)]);
+    fireEvent.error(screen.getByTestId('sign-image'));
     expect(screen.getByTestId('sign-placeholder')).toBeInTheDocument();
   });
 
+  it('shows 3 alternative buttons instead of True/False', () => {
+    renderQuiz([makeSignQ(10001)]);
+    expect(screen.queryByRole('button', { name: /verdadeiro/i })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Opção A' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Opção B' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Opção C' })).toBeInTheDocument();
+  });
+
+  it('clicking an alternative marks it as pressed', () => {
+    renderQuiz([makeSignQ(10001)]);
+    const btn = screen.getByRole('button', { name: 'Opção A' });
+    expect(btn).toHaveAttribute('aria-pressed', 'false');
+    fireEvent.click(btn);
+    expect(btn).toHaveAttribute('aria-pressed', 'true');
+  });
+
+  it('only one alternative is selected at a time', () => {
+    renderQuiz([makeSignQ(10001)]);
+    fireEvent.click(screen.getByRole('button', { name: 'Opção A' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Opção B' }));
+    expect(screen.getByRole('button', { name: 'Opção A' })).toHaveAttribute(
+      'aria-pressed',
+      'false',
+    );
+    expect(screen.getByRole('button', { name: 'Opção B' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'Opção C' })).toHaveAttribute(
+      'aria-pressed',
+      'false',
+    );
+  });
+
+  it('selected alternative persists when revisiting the question', () => {
+    const qs: Question[] = [makeSignQ(10001), makeGeralQ(2, true)];
+    renderQuiz(qs);
+    fireEvent.click(screen.getByRole('button', { name: 'Opção C' }));
+    fireEvent.click(screen.getByRole('button', { name: /próximo/i }));
+    fireEvent.click(screen.getByRole('button', { name: /anterior/i }));
+    expect(screen.getByRole('button', { name: 'Opção C' })).toHaveAttribute('aria-pressed', 'true');
+  });
+
+  it('calls onFinish with the selected alternative index', () => {
+    const onFinish = vi.fn();
+    renderQuiz([makeSignQ(10001)], 'simples', onFinish);
+    fireEvent.click(screen.getByRole('button', { name: 'Opção B' }));
+    fireEvent.click(screen.getByRole('button', { name: /finalizar/i }));
+    expect(onFinish).toHaveBeenCalledOnce();
+    const answers = onFinish.mock.calls[0][0] as Map<number, UserAnswer>;
+    expect(answers.get(10001)).toBe(1);
+  });
+});
+
+describe('QuizRunner — accessibility', () => {
   it('renders a main landmark', () => {
     renderQuiz();
     expect(screen.getByRole('main')).toBeInTheDocument();
