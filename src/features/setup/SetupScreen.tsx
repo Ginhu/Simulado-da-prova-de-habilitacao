@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useLanguage } from '../../lib/LanguageContext';
 import { SUPPORTED_LANGUAGES, LANGUAGE_LABELS, getUiStrings } from '../../lib/i18n';
 import type { Language } from '../../lib/i18n';
@@ -12,9 +12,26 @@ interface SetupScreenProps {
 }
 
 export function SetupScreen({ onStart }: SetupScreenProps) {
-  const { ui, language, setLanguage } = useLanguage();
+  const { ui, language, setLanguage, questions } = useLanguage();
   const [mode, setMode] = useState<QuizMode>('simples');
   const [disclaimerOpen, setDisclaimerOpen] = useState(true);
+
+  // Reset mode when language changes — chapter names are localized
+  useEffect(() => {
+    setMode('simples');
+  }, [language]);
+
+  const geralChapters = [...new Set(
+    questions.filter((q) => q.categoria === 'geral').map((q) => q.capitulo),
+  )];
+  const signChapters = [...new Set(
+    questions.filter((q) => q.categoria === 'sign').map((q) => q.capitulo),
+  )];
+  const countByChapter = questions.reduce<Record<string, number>>((acc, q) => {
+    acc[q.capitulo] = (acc[q.capitulo] || 0) + 1;
+    return acc;
+  }, {});
+  const signTotal = questions.filter((q) => q.categoria === 'sign').length;
 
   return (
     <main className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
@@ -88,8 +105,27 @@ export function SetupScreen({ onStart }: SetupScreenProps) {
             onChange={(e) => setMode(e.target.value as QuizMode)}
             className="border border-gray-300 rounded-lg px-3 py-2 text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
-            <option value="simples">{ui.setup.modeSimple}</option>
-            <option value="completo">{ui.setup.modeFull}</option>
+            <optgroup label={ui.setup.modeGroupQuizzes}>
+              <option value="simples">{ui.setup.modeSimple}</option>
+              <option value="completo">{ui.setup.modeFull}</option>
+            </optgroup>
+            <optgroup label={ui.setup.modeGroupChapters}>
+              {geralChapters.map((ch) => (
+                <option key={ch} value={`chapter:${ch}`}>
+                  {ch} ({countByChapter[ch]})
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label={ui.setup.modeGroupSigns}>
+              <option value="signs:all">
+                {ui.setup.modeAllSigns} ({signTotal})
+              </option>
+              {signChapters.map((ch) => (
+                <option key={ch} value={`signs:${ch}`}>
+                  {ch} ({countByChapter[ch]})
+                </option>
+              ))}
+            </optgroup>
           </select>
         </div>
 

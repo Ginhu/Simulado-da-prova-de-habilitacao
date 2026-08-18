@@ -39,10 +39,11 @@ function renderQuiz(
   questions: Question[] = THREE_QS,
   mode: QuizMode = 'simples',
   onFinish = vi.fn(),
+  onExit = vi.fn(),
 ) {
   return render(
     <LanguageProvider>
-      <QuizRunner questions={questions} mode={mode} onFinish={onFinish} />
+      <QuizRunner questions={questions} mode={mode} onFinish={onFinish} onExit={onExit} />
     </LanguageProvider>,
   );
 }
@@ -230,5 +231,30 @@ describe('QuizRunner — accessibility', () => {
     screen.getAllByRole('button').forEach((btn) => {
       expect(btn).toHaveAttribute('type', 'button');
     });
+  });
+});
+
+describe('QuizRunner — exit button', () => {
+  it('renders the exit button', () => {
+    renderQuiz();
+    expect(screen.getByRole('button', { name: /início/i })).toBeInTheDocument();
+  });
+
+  it('does not call onExit when user cancels the confirmation', () => {
+    const onExit = vi.fn();
+    vi.stubGlobal('confirm', () => false);
+    renderQuiz(THREE_QS, 'simples', vi.fn(), onExit);
+    fireEvent.click(screen.getByRole('button', { name: /início/i }));
+    expect(onExit).not.toHaveBeenCalled();
+    vi.unstubAllGlobals();
+  });
+
+  it('calls onExit when user confirms', () => {
+    const onExit = vi.fn();
+    vi.stubGlobal('confirm', () => true);
+    renderQuiz(THREE_QS, 'simples', vi.fn(), onExit);
+    fireEvent.click(screen.getByRole('button', { name: /início/i }));
+    expect(onExit).toHaveBeenCalledOnce();
+    vi.unstubAllGlobals();
   });
 });

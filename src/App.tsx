@@ -20,7 +20,18 @@ function AppContent() {
   const [quizResult, setQuizResult] = useState<QuizResult | null>(null);
 
   function pickQuestions(mode: QuizMode): Question[] {
-    return mode === 'simples' ? selectQuestions(questions) : shuffleArray([...questions]);
+    if (mode === 'simples') return selectQuestions(questions);
+    if (mode === 'completo') return shuffleArray([...questions]);
+    if (mode === 'signs:all') return shuffleArray(questions.filter((q) => q.categoria === 'sign'));
+    if (mode.startsWith('signs:')) {
+      const chapter = mode.slice('signs:'.length);
+      return shuffleArray(questions.filter((q) => q.categoria === 'sign' && q.capitulo === chapter));
+    }
+    if (mode.startsWith('chapter:')) {
+      const chapter = mode.slice('chapter:'.length);
+      return shuffleArray(questions.filter((q) => q.capitulo === chapter));
+    }
+    return shuffleArray([...questions]);
   }
 
   function handleStart(mode: QuizMode) {
@@ -49,7 +60,7 @@ function AppContent() {
     <>
       {screen === 'setup' && <SetupScreen onStart={handleStart} />}
       {screen === 'quiz' && (
-        <QuizRunner questions={selectedQuestions} mode={quizMode} onFinish={handleFinish} />
+        <QuizRunner questions={selectedQuestions} mode={quizMode} onFinish={handleFinish} onExit={handleNewQuiz} />
       )}
       {screen === 'results' && quizResult && (
         <ResultsModal result={quizResult} onRetry={handleRetry} onNewQuiz={handleNewQuiz} />

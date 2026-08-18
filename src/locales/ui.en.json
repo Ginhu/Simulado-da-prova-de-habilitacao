@@ -5,6 +5,10 @@
     "modeLabel": "Quiz mode",
     "modeSimple": "Simple Quiz (95 questions)",
     "modeFull": "Full Quiz (all questions)",
+    "modeGroupQuizzes": "Quizzes",
+    "modeGroupChapters": "Manual chapters",
+    "modeGroupSigns": "Traffic signs",
+    "modeAllSigns": "All traffic signs",
     "startButton": "Start"
   },
   "quiz": {
@@ -14,7 +18,9 @@
     "prevButton": "Previous",
     "nextButton": "Next",
     "finishButton": "Finish",
-    "unansweredWarning": "{count} unanswered question(s). Finish anyway?"
+    "unansweredWarning": "{count} unanswered question(s). Finish anyway?",
+    "exitButton": "← Home",
+    "exitWarning": "Are you sure you want to exit? Your quiz progress will be lost."
   },
   "disclaimer": {
     "title": "Important notice",

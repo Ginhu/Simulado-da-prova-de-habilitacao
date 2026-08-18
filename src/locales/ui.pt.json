@@ -5,6 +5,10 @@
     "modeLabel": "Modo de simulado",
     "modeSimple": "Simulado Simples (95 perguntas)",
     "modeFull": "Simulado Completo (todas as perguntas)",
+    "modeGroupQuizzes": "Simulados",
+    "modeGroupChapters": "Capítulos do manual",
+    "modeGroupSigns": "Sinalização",
+    "modeAllSigns": "Todas as sinalizações",
     "startButton": "Iniciar"
   },
   "quiz": {
@@ -14,7 +18,9 @@
     "prevButton": "Anterior",
     "nextButton": "Próximo",
     "finishButton": "Finalizar",
-    "unansweredWarning": "{count} pergunta(s) sem resposta. Finalizar mesmo assim?"
+    "unansweredWarning": "{count} pergunta(s) sem resposta. Finalizar mesmo assim?",
+    "exitButton": "← Início",
+    "exitWarning": "Tem certeza que deseja sair? O progresso do simulado será perdido."
   },
   "disclaimer": {
     "title": "Aviso importante",

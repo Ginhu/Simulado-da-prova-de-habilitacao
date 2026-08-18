@@ -7,6 +7,7 @@ interface QuizRunnerProps {
   questions: Question[];
   mode: QuizMode;
   onFinish: (answers: Map<number, UserAnswer>) => void;
+  onExit: () => void;
 }
 
 function formatStr(template: string, vars: Record<string, string | number>): string {
@@ -69,7 +70,7 @@ function SignAlternatives({
   );
 }
 
-export function QuizRunner({ questions, onFinish }: QuizRunnerProps) {
+export function QuizRunner({ questions, onFinish, onExit }: QuizRunnerProps) {
   const { ui } = useLanguage();
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Map<number, UserAnswer>>(new Map());
@@ -91,12 +92,27 @@ export function QuizRunner({ questions, onFinish }: QuizRunnerProps) {
     onFinish(answers);
   }
 
+  function handleExitClick() {
+    if (window.confirm(ui.quiz.exitWarning)) onExit();
+  }
+
   return (
     <main className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
       <div className="bg-white rounded-2xl shadow-md w-full max-w-lg p-6 sm:p-8 flex flex-col gap-6">
-        <p className="text-sm text-gray-500 text-center" aria-live="polite" aria-atomic="true">
-          {formatStr(ui.quiz.progress, { current: currentIndex + 1, total: questions.length })}
-        </p>
+        <div className="flex items-center justify-between">
+          <button
+            type="button"
+            onClick={handleExitClick}
+            className="text-sm text-gray-400 hover:text-gray-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded"
+          >
+            {ui.quiz.exitButton}
+          </button>
+          <p className="text-sm text-gray-500" aria-live="polite" aria-atomic="true">
+            {formatStr(ui.quiz.progress, { current: currentIndex + 1, total: questions.length })}
+          </p>
+          <div className="w-16" />
+        </div>
+
 
         {question.categoria === 'sign' && <SignImage imageUrl={question.imageUrl} />}
 

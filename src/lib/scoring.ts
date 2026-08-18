@@ -4,7 +4,7 @@ export const QUIZ_SIZE = 95;
 export const PASS_THRESHOLD = 90;
 export const PASS_RATIO = PASS_THRESHOLD / QUIZ_SIZE;
 
-export type QuizMode = 'simples' | 'completo';
+export type QuizMode = 'simples' | 'completo' | `chapter:${string}` | `signs:${string}`;
 
 // boolean for geral (true/false answer), number for sign (selected alternative index)
 export type UserAnswer = boolean | number | null;
