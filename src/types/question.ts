@@ -1,14 +1,28 @@
 export type DifficultyLevel = 'Facil' | 'Medio' | 'Dificil';
 export type QuestionType = 'Padrao' | 'Pegadinha';
-export type QuestionCategory = 'geral' | 'sign';
 
-export interface Question {
+export interface GeralQuestion {
   id: number;
+  categoria: 'geral';
   capitulo: string;
   paginaReferencia: string;
   pergunta: string;
   respostaCorreta: boolean;
   nivelDificuldade: DifficultyLevel;
   tipo: QuestionType;
-  categoria: QuestionCategory;
 }
+
+export interface SignQuestion {
+  id: number;
+  categoria: 'sign';
+  capitulo: string;
+  paginaReferencia: string;
+  pergunta: string;
+  imageUrl: string;
+  alternativas: string[];
+  respostaCorretaIndex: number;
+  nivelDificuldade: DifficultyLevel;
+  tipo: QuestionType;
+}
+
+export type Question = GeralQuestion | SignQuestion;

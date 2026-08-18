@@ -2,19 +2,16 @@ import { useState } from 'react';
 import { useLanguage } from '../../lib/LanguageContext';
 import signImages from '../../assets/signs/index';
 import type { Question } from '../../types/question';
-import type { QuizMode } from '../../lib/scoring';
+import type { QuizMode, UserAnswer } from '../../lib/scoring';
 
 interface QuizRunnerProps {
   questions: Question[];
   mode: QuizMode;
-  onFinish: (answers: Map<number, boolean | null>) => void;
+  onFinish: (answers: Map<number, UserAnswer>) => void;
 }
 
 function formatStr(template: string, vars: Record<string, string | number>): string {
-  return Object.entries(vars).reduce(
-    (s, [k, v]) => s.replace(`{${k}}`, String(v)),
-    template,
-  );
+  return Object.entries(vars).reduce((s, [k, v]) => s.replace(`{${k}}`, String(v)), template);
 }
 
 function SignImage({ id }: { id: number }) {
@@ -46,7 +43,7 @@ function SignImage({ id }: { id: number }) {
 export function QuizRunner({ questions, onFinish }: QuizRunnerProps) {
   const { ui } = useLanguage();
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [answers, setAnswers] = useState<Map<number, boolean | null>>(new Map());
+  const [answers, setAnswers] = useState<Map<number, UserAnswer>>(new Map());
 
   const question = questions[currentIndex];
   const isFirst = currentIndex === 0;
@@ -68,11 +65,7 @@ export function QuizRunner({ questions, onFinish }: QuizRunnerProps) {
   return (
     <main className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
       <div className="bg-white rounded-2xl shadow-md w-full max-w-lg p-6 sm:p-8 flex flex-col gap-6">
-        <p
-          className="text-sm text-gray-500 text-center"
-          aria-live="polite"
-          aria-atomic="true"
-        >
+        <p className="text-sm text-gray-500 text-center" aria-live="polite" aria-atomic="true">
           {formatStr(ui.quiz.progress, { current: currentIndex + 1, total: questions.length })}
         </p>
 
