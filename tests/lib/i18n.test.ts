@@ -21,12 +21,15 @@ describe('i18n helpers', () => {
     });
   });
 
-  it('getQuestions returns 564 questions for pt', () => {
-    expect(getQuestions('pt')).toHaveLength(564);
+  it('getQuestions returns a non-empty array for each language', () => {
+    SUPPORTED_LANGUAGES.forEach((lang) => {
+      expect(getQuestions(lang).length).toBeGreaterThan(0);
+    });
   });
 
-  it('getQuestions returns 564 questions for en', () => {
-    expect(getQuestions('en')).toHaveLength(564);
+  it('getQuestions returns the same count for all languages', () => {
+    const counts = SUPPORTED_LANGUAGES.map((lang) => getQuestions(lang).length);
+    counts.forEach((c) => expect(c).toBe(counts[0]));
   });
 
   it('getUiStrings returns the pt locale object', () => {

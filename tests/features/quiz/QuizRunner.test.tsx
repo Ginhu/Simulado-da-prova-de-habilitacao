@@ -2,23 +2,38 @@ import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
 import { LanguageProvider } from '../../../src/lib/LanguageContext';
 import { QuizRunner } from '../../../src/features/quiz/QuizRunner';
-import type { Question } from '../../../src/types/question';
+import type { GeralQuestion, SignQuestion, Question } from '../../../src/types/question';
 import type { QuizMode } from '../../../src/lib/scoring';
 
-function makeQ(id: number, correct: boolean, categoria: 'geral' | 'sign' = 'geral'): Question {
+function makeGeralQ(id: number, correct: boolean): GeralQuestion {
   return {
     id,
+    categoria: 'geral',
     capitulo: 'Cap 1',
     paginaReferencia: '1',
     pergunta: `Pergunta ${id}`,
     respostaCorreta: correct,
     nivelDificuldade: 'Medio',
     tipo: 'Padrao',
-    categoria,
   };
 }
 
-const THREE_QS: Question[] = [makeQ(1, true), makeQ(2, false), makeQ(3, true)];
+function makeSignQ(id: number): SignQuestion {
+  return {
+    id,
+    categoria: 'sign',
+    capitulo: 'Sinalização de Regulamentação',
+    paginaReferencia: '',
+    pergunta: 'Qual é o significado desta placa?',
+    imageUrl: 'https://example.com/sign.svg',
+    alternativas: ['Opção A', 'Opção B', 'Opção C'],
+    respostaCorretaIndex: 0,
+    nivelDificuldade: 'Facil',
+    tipo: 'Padrao',
+  };
+}
+
+const THREE_QS: Question[] = [makeGeralQ(1, true), makeGeralQ(2, false), makeGeralQ(3, true)];
 
 function renderQuiz(
   questions: Question[] = THREE_QS,
@@ -55,7 +70,7 @@ describe('QuizRunner', () => {
   });
 
   it('Next button is not shown on a single-question bank', () => {
-    renderQuiz([makeQ(1, true)]);
+    renderQuiz([makeGeralQ(1, true)]);
     expect(screen.queryByRole('button', { name: /próximo/i })).not.toBeInTheDocument();
   });
 
@@ -124,7 +139,7 @@ describe('QuizRunner', () => {
   it('calls onFinish without confirm when all questions are answered', () => {
     const onFinish = vi.fn();
     const confirmSpy = vi.spyOn(window, 'confirm');
-    renderQuiz([makeQ(1, true)], 'simples', onFinish);
+    renderQuiz([makeGeralQ(1, true)], 'simples', onFinish);
     fireEvent.click(screen.getByRole('button', { name: /verdadeiro/i }));
     fireEvent.click(screen.getByRole('button', { name: /finalizar/i }));
     expect(confirmSpy).not.toHaveBeenCalled();
@@ -132,8 +147,8 @@ describe('QuizRunner', () => {
     confirmSpy.mockRestore();
   });
 
-  it('sign question shows placeholder when no image is mapped', () => {
-    renderQuiz([makeQ(1, true, 'sign')]);
+  it('sign question shows placeholder when image fails to load', () => {
+    renderQuiz([makeSignQ(10001)]);
     expect(screen.getByTestId('sign-placeholder')).toBeInTheDocument();
   });
 

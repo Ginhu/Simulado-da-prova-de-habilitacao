@@ -1,5 +1,5 @@
 import { useLanguage } from '../../lib/LanguageContext';
-import type { QuizResult } from '../../lib/scoring';
+import type { QuizResult, UserAnswer } from '../../lib/scoring';
 
 interface ResultsModalProps {
   result: QuizResult;
@@ -8,16 +8,13 @@ interface ResultsModalProps {
 }
 
 function formatStr(template: string, vars: Record<string, string | number>): string {
-  return Object.entries(vars).reduce(
-    (s, [k, v]) => s.replace(`{${k}}`, String(v)),
-    template,
-  );
+  return Object.entries(vars).reduce((s, [k, v]) => s.replace(`{${k}}`, String(v)), template);
 }
 
 export function ResultsModal({ result, onRetry, onNewQuiz }: ResultsModalProps) {
   const { ui } = useLanguage();
 
-  function displayAnswer(answer: boolean | null): string {
+  function displayAnswer(answer: UserAnswer): string {
     if (answer === true) return ui.results.answerTrue;
     if (answer === false) return ui.results.answerFalse;
     return '—';
@@ -60,7 +57,10 @@ export function ResultsModal({ result, onRetry, onNewQuiz }: ResultsModalProps) 
                       {ui.results.yourAnswer}: {displayAnswer(userAnswer)}
                     </span>
                     <span className="text-green-600">
-                      {ui.results.correctAnswer}: {displayAnswer(question.respostaCorreta)}
+                      {ui.results.correctAnswer}:{' '}
+                      {question.categoria === 'geral'
+                        ? displayAnswer(question.respostaCorreta)
+                        : '—'}
                     </span>
                   </div>
                 </div>

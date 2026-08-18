@@ -6,9 +6,12 @@ export const PASS_RATIO = PASS_THRESHOLD / QUIZ_SIZE;
 
 export type QuizMode = 'simples' | 'completo';
 
+// boolean for geral (true/false answer), number for sign (selected alternative index)
+export type UserAnswer = boolean | number | null;
+
 export interface WrongQuestion {
   question: Question;
-  userAnswer: boolean | null;
+  userAnswer: UserAnswer;
 }
 
 export interface QuizResult {
@@ -19,9 +22,15 @@ export interface QuizResult {
   mode: QuizMode;
 }
 
+function isCorrect(question: Question, userAnswer: UserAnswer): boolean {
+  if (userAnswer === null) return false;
+  if (question.categoria === 'geral') return userAnswer === question.respostaCorreta;
+  return userAnswer === question.respostaCorretaIndex;
+}
+
 export function calculateResult(
   questions: Question[],
-  answers: Map<number, boolean | null>,
+  answers: Map<number, UserAnswer>,
   mode: QuizMode,
 ): QuizResult {
   const wrongQuestions: WrongQuestion[] = [];
@@ -29,7 +38,7 @@ export function calculateResult(
 
   for (const question of questions) {
     const userAnswer = answers.get(question.id) ?? null;
-    if (userAnswer === question.respostaCorreta) {
+    if (isCorrect(question, userAnswer)) {
       score++;
     } else {
       wrongQuestions.push({ question, userAnswer });
@@ -37,8 +46,7 @@ export function calculateResult(
   }
 
   const total = questions.length;
-  const minPass =
-    mode === 'simples' ? PASS_THRESHOLD : Math.ceil(PASS_RATIO * total);
+  const minPass = mode === 'simples' ? PASS_THRESHOLD : Math.ceil(PASS_RATIO * total);
 
   return { score, total, passed: score >= minPass, wrongQuestions, mode };
 }

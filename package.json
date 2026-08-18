@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "generate-data": "node scripts/generate-data.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
