@@ -16,6 +16,11 @@
     "finishButton": "Finalizar",
     "unansweredWarning": "{count} pergunta(s) sem resposta. Finalizar mesmo assim?"
   },
+  "disclaimer": {
+    "title": "Aviso importante",
+    "body": "Este simulado foi criado para ajudar candidatos a se preparar, estudar e verificar seus conhecimentos sobre as leis de trânsito japonesas. Ele não tem como objetivo reproduzir com exatidão as perguntas da prova oficial — use-o como ferramenta de estudo, e não como previsão do conteúdo do exame real.",
+    "close": "Entendido"
+  },
   "results": {
     "scoreLabel": "Resultado: {score}/{total}",
     "passLabel": "Aprovado!",

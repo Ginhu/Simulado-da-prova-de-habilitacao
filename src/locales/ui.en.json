@@ -16,6 +16,11 @@
     "finishButton": "Finish",
     "unansweredWarning": "{count} unanswered question(s). Finish anyway?"
   },
+  "disclaimer": {
+    "title": "Important notice",
+    "body": "This quiz was created to help candidates prepare, study, and verify their knowledge of Japanese traffic laws. It is not intended to replicate the official exam questions exactly — use it as a study tool, not as a prediction of what the real test will contain.",
+    "close": "Got it"
+  },
   "results": {
     "scoreLabel": "Score: {score}/{total}",
     "passLabel": "Passed!",
