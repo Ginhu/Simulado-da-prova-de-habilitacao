@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, type ChangeEvent } from 'react';
 import signsData from '../../../signs_questions.json';
 
 type SignEntry = (typeof signsData.signs_entries)[number];
@@ -89,7 +89,7 @@ export function SignsCatalogPreview() {
               value={fromInput}
               min={minId}
               max={maxId}
-              onChange={(e) => setFromInput(Number(e.target.value))}
+              onChange={(e: ChangeEvent<HTMLInputElement>) => setFromInput(Number(e.target.value))}
               className="w-24 rounded-lg border border-gray-300 px-3 py-2 text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </label>

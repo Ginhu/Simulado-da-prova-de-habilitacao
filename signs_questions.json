@@ -1,0 +1,3560 @@
+{
+  "question_en": "What is the meaning for this sign?",
+  "question_por": "Qual é o significado desta placa?",
+  "question_tag": null,
+  "signs_entries": [
+    {
+      "id": 1,
+      "type": "regulatory",
+      "meaning_en": "No traffic (road closed)",
+      "meaning_por": "Trânsito proibido",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_301.svg",
+      "answers_en": [
+        "No traffic (road closed)",
+        "Crossing into the right lane to overtake is prohibited",
+        "Slow down"
+      ],
+      "answers_por": [
+        "Trânsito proibido",
+        "É proibido transitar transpondo a pista da direita para ultrapassagem",
+        "Devagar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 2,
+      "type": "regulatory",
+      "meaning_en": "Vehicle traffic is prohibited",
+      "meaning_por": "É proibido o trânsito de veículos",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_302.svg",
+      "answers_en": [
+        "Vehicle traffic is prohibited",
+        "Priority road",
+        "Exclusive traffic for automobiles (high-speed national highway or vehicle-exclusive road)"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de veículos",
+        "Via preferencial",
+        "Circulação exclusiva de automóveis"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 3,
+      "type": "regulatory",
+      "meaning_en": "Vehicle access is prohibited",
+      "meaning_por": "É proibido o acesso de veículos",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_303.svg",
+      "answers_en": [
+        "Vehicle access is prohibited",
+        "Designates the traffic lane for trailers on high-speed expressways",
+        "Crossing the road is prohibited (except to turn left into/out of a facility on the road)"
+      ],
+      "answers_por": [
+        "É proibido o acesso de veículos",
+        "Determina a pista de rolamento dos reboques nas auto-estradas de alta velocidade",
+        "Proibido atravessar a pista"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 4,
+      "type": "regulatory",
+      "meaning_en": "Vehicle traffic prohibited, except motorcycles",
+      "meaning_por": "É proibido o trânsito de veículos, exceto motocicletas",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_304.svg",
+      "answers_en": [
+        "Vehicle traffic prohibited, except motorcycles",
+        "Roundabout with clockwise circulation",
+        "Large bus traffic is prohibited"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de veículos, exceto motocicletas",
+        "Rotatória com sentido circular à direita",
+        "É proibido o trânsito de ônibus de grande porte"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 5,
+      "type": "regulatory",
+      "meaning_en": "Large truck traffic is prohibited, among other heavy vehicles",
+      "meaning_por": "É proibido o trânsito de caminhões de grande porte, etc.",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_305.svg",
+      "answers_en": [
+        "Large truck traffic is prohibited, among other heavy vehicles",
+        "Stopping and parking are both prohibited",
+        "Trucks exceeding the specified weight limit are prohibited"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de caminhões de grande porte, etc.",
+        "É proibido estacionar e parar",
+        "É proibido o trânsito de caminhões que excedam o limite do peso especificado"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 6,
+      "type": "regulatory",
+      "meaning_en": "Trucks exceeding the specified weight limit are prohibited",
+      "meaning_por": "É proibido o trânsito de caminhões que excedam o limite do peso especificado",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_305_and_503-C.svg",
+      "answers_en": [
+        "Trucks exceeding the specified weight limit are prohibited",
+        "Sound horn",
+        "Stretch where sounding the horn is required for motor vehicles and trams"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de caminhões que excedam o limite do peso especificado",
+        "Buzine",
+        "Trecho de acionar a buzina"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 7,
+      "type": "regulatory",
+      "meaning_en": "Large bus traffic is prohibited",
+      "meaning_por": "É proibido o trânsito de ônibus de grande porte",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_306.svg",
+      "answers_en": [
+        "Large bus traffic is prohibited",
+        "Exclusive lane for common bicycles",
+        "Vehicle traffic prohibited, except motorcycles"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de ônibus de grande porte",
+        "Faixa exclusiva para bicicletas comuns",
+        "É proibido o trânsito de veículos, exceto motocicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 8,
+      "type": "regulatory",
+      "meaning_en": "Motorcycle and moped traffic is prohibited",
+      "meaning_por": "É proibido o trânsito de motocicletas e bicicletas motorizadas",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_307.svg",
+      "answers_en": [
+        "Motorcycle and moped traffic is prohibited",
+        "U-turns are prohibited",
+        "Stop line"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de motocicletas e bicicletas motorizadas",
+        "É proibido retornar",
+        "Linha de parada"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 9,
+      "type": "regulatory",
+      "meaning_en": "Large and standard motorcycles are prohibited from carrying a passenger",
+      "meaning_por": "É proibido o trânsito de motocicleta grande e comum com passageiro",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_310-2.svg",
+      "answers_en": [
+        "Large and standard motorcycles are prohibited from carrying a passenger",
+        "Exclusive lane for common bicycles",
+        "Maximum permitted height"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de motocicleta grande e comum com passageiro",
+        "Faixa exclusiva para bicicletas comuns",
+        "Altura máxima permitida"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 10,
+      "type": "regulatory",
+      "meaning_en": "Light vehicle traffic is prohibited, except bicycles",
+      "meaning_por": "É proibido o trânsito de veículos leves, exceto bicicletas",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_308.svg",
+      "answers_en": [
+        "Light vehicle traffic is prohibited, except bicycles",
+        "Riding side by side is permitted",
+        "Priority traffic lane for buses"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de veículos leves, exceto bicicletas",
+        "É permitido transitar lado a lado",
+        "Pista de rolamento de prioridade para ônibus"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 11,
+      "type": "regulatory",
+      "meaning_en": "Bicycle traffic is prohibited",
+      "meaning_por": "É proibido o trânsito de bicicletas",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_309.svg",
+      "answers_en": [
+        "Bicycle traffic is prohibited",
+        "Exclusive for pedestrians (roads exclusively or designated for pedestrians)",
+        "Stop"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de bicicletas",
+        "Exclusivo para pedestres",
+        "Pare"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 12,
+      "type": "regulatory",
+      "meaning_en": "Both indicated vehicle types are prohibited from traffic",
+      "meaning_por": "É proibido o trânsito de veículos (ambos indicados)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_310.svg",
+      "answers_en": [
+        "Both indicated vehicle types are prohibited from traffic",
+        "Designates the traffic lane for trailers on high-speed expressways",
+        "One-way traffic"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de veículos (ambos indicados)",
+        "Determina a pista de rolamento dos reboques nas auto-estradas de alta velocidade",
+        "Sentido único"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 13,
+      "type": "regulatory",
+      "meaning_en": "Vehicles without tire chains are prohibited (chains required)",
+      "meaning_por": "Proibido o trânsito de veículos sem correntes atreladas às rodas",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_310-3.svg",
+      "answers_en": [
+        "Vehicles without tire chains are prohibited (chains required)",
+        "Exclusive traffic for automobiles (high-speed national highway or vehicle-exclusive road)",
+        "Parallel parking"
+      ],
+      "answers_por": [
+        "Proibido o trânsito de veículos sem correntes atreladas às rodas",
+        "Circulação exclusiva de automóveis",
+        "Estacionamento paralelo"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 14,
+      "type": "regulatory",
+      "meaning_en": "Traffic outside the indicated direction is prohibited — follow only the direction shown by the arrow",
+      "meaning_por": "É proibido o trânsito fora do indicado. Siga somente no sentido indicado pela seta direcional",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_311-C.svg",
+      "answers_en": [
+        "Traffic outside the indicated direction is prohibited — follow only the direction shown by the arrow",
+        "Vehicle traffic is prohibited",
+        "Angled parking"
+      ],
+      "answers_por": [
+        "É proibido o trânsito fora do indicado. Siga somente no sentido indicado pela seta direcional",
+        "É proibido o trânsito de veículos",
+        "Estacionamento em ângulo"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 15,
+      "type": "regulatory",
+      "meaning_en": "Crossing the road is prohibited (except to turn left into/out of a facility on the road)",
+      "meaning_por": "Proibido atravessar a pista",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_312.svg",
+      "answers_en": [
+        "Crossing the road is prohibited (except to turn left into/out of a facility on the road)",
+        "Center dividing line",
+        "Traffic outside the indicated direction is prohibited — follow only the direction shown by the arrow"
+      ],
+      "answers_por": [
+        "Proibido atravessar a pista",
+        "Linha de divisão central",
+        "É proibido o trânsito fora do indicado. Siga somente no sentido indicado pela seta direcional"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 16,
+      "type": "regulatory",
+      "meaning_en": "U-turns are prohibited",
+      "meaning_por": "É proibido retornar",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_313.svg",
+      "answers_en": [
+        "U-turns are prohibited",
+        "Right-angle parking",
+        "Vehicles carrying dangerous cargo are prohibited"
+      ],
+      "answers_por": [
+        "É proibido retornar",
+        "Estacionamento em ângulo reto",
+        "É proibido o trânsito de veículos com carga perigosa"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 17,
+      "type": "regulatory",
+      "meaning_en": "Crossing into the right lane to overtake is prohibited",
+      "meaning_por": "É proibido transitar transpondo a pista da direita para ultrapassagem",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_314.svg",
+      "answers_en": [
+        "Crossing into the right lane to overtake is prohibited",
+        "Large bus traffic is prohibited",
+        "Parallel parking"
+      ],
+      "answers_por": [
+        "É proibido transitar transpondo a pista da direita para ultrapassagem",
+        "É proibido o trânsito de ônibus de grande porte",
+        "Estacionamento paralelo"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 18,
+      "type": "regulatory",
+      "meaning_en": "Overtaking is prohibited",
+      "meaning_por": "É proibido ultrapassar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/u1.jpeg",
+      "answers_en": [
+        "Overtaking is prohibited",
+        "Designates the traffic lane for specific motorized vehicle types",
+        "Maximum permitted speed"
+      ],
+      "answers_por": [
+        "É proibido ultrapassar",
+        "Determina a pista de rolamento dos veículos motorizados de tipo específico",
+        "Velocidade máxima permitida"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 19,
+      "type": "regulatory",
+      "meaning_en": "Stopping and parking are both prohibited",
+      "meaning_por": "É proibido estacionar e parar",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_315.svg",
+      "answers_en": [
+        "Stopping and parking are both prohibited",
+        "Minimum permitted speed",
+        "Bicycle crossing"
+      ],
+      "answers_por": [
+        "É proibido estacionar e parar",
+        "Velocidade mínima permitida",
+        "Faixa de travessia de bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 20,
+      "type": "regulatory",
+      "meaning_en": "Parking is prohibited (during the posted hours)",
+      "meaning_por": "É proibido estacionar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/parking-time.png",
+      "answers_en": [
+        "Parking is prohibited (during the posted hours)",
+        "Center dividing line",
+        "Bicycle traffic is prohibited"
+      ],
+      "answers_por": [
+        "É proibido estacionar",
+        "Linha de divisão central",
+        "É proibido o trânsito de bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 21,
+      "type": "regulatory",
+      "meaning_en": "Parking outside the indicated space is prohibited",
+      "meaning_por": "É proibido estacionar dentro do espaço indicado",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/parking.png",
+      "answers_en": [
+        "Parking outside the indicated space is prohibited",
+        "Large bus traffic is prohibited",
+        "Priority traffic lane for buses"
+      ],
+      "answers_por": [
+        "É proibido estacionar dentro do espaço indicado",
+        "É proibido o trânsito de ônibus de grande porte",
+        "Pista de rolamento de prioridade para ônibus"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 22,
+      "type": "regulatory",
+      "meaning_en": "Indicates a time-limited parking area",
+      "meaning_por": "Área de estacionamento com tempo limitado",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_318.svg",
+      "answers_en": [
+        "Indicates a time-limited parking area",
+        "Stop",
+        "Parking is prohibited (during the posted hours)"
+      ],
+      "answers_por": [
+        "Área de estacionamento com tempo limitado",
+        "Pare",
+        "É proibido estacionar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 23,
+      "type": "regulatory",
+      "meaning_en": "Vehicles carrying dangerous cargo are prohibited",
+      "meaning_por": "É proibido o trânsito de veículos com carga perigosa",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_319.svg",
+      "answers_en": [
+        "Vehicles carrying dangerous cargo are prohibited",
+        "Parking exclusive for the elderly, etc.",
+        "Vehicle traffic prohibited, except motorcycles"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de veículos com carga perigosa",
+        "Estacionamento exclusivo para idosos, etc.",
+        "É proibido o trânsito de veículos, exceto motocicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 24,
+      "type": "regulatory",
+      "meaning_en": "Maximum permitted weight",
+      "meaning_por": "Peso máximo permitido",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_320.svg",
+      "answers_en": [
+        "Maximum permitted weight",
+        "Parallel parking",
+        "Pedestrian crossing"
+      ],
+      "answers_por": [
+        "Peso máximo permitido",
+        "Estacionamento paralelo",
+        "Faixa de travessia de pedestres"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 25,
+      "type": "regulatory",
+      "meaning_en": "Maximum permitted height",
+      "meaning_por": "Altura máxima permitida",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_321.svg",
+      "answers_en": [
+        "Maximum permitted height",
+        "Priority road",
+        "Designates the traffic lane for these vehicles"
+      ],
+      "answers_por": [
+        "Altura máxima permitida",
+        "Via preferencial",
+        "Determina a pista de rolamento dos veículos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 26,
+      "type": "regulatory",
+      "meaning_en": "Maximum permitted width",
+      "meaning_por": "Largura máxima permitida",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_322.svg",
+      "answers_en": [
+        "Maximum permitted width",
+        "No traffic (road closed)",
+        "Crossing into the right lane to overtake is prohibited"
+      ],
+      "answers_por": [
+        "Largura máxima permitida",
+        "Trânsito proibido",
+        "É proibido transitar transpondo a pista da direita para ultrapassagem"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 27,
+      "type": "regulatory",
+      "meaning_en": "Maximum permitted speed",
+      "meaning_por": "Velocidade máxima permitida",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_323_(50).svg",
+      "answers_en": [
+        "Maximum permitted speed",
+        "No traffic (road closed)",
+        "Stretch where sounding the horn is required for motor vehicles and trams"
+      ],
+      "answers_por": [
+        "Velocidade máxima permitida",
+        "Trânsito proibido",
+        "Trecho de acionar a buzina"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 28,
+      "type": "regulatory",
+      "meaning_en": "Maximum permitted speed for specific vehicle types",
+      "meaning_por": "Velocidade máxima permitida a veículos específicos",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/vel-max-vei.png",
+      "answers_en": [
+        "Maximum permitted speed for specific vehicle types",
+        "Right turn for motorized bicycles (direct system)",
+        "Indicates a time-limited parking area"
+      ],
+      "answers_por": [
+        "Velocidade máxima permitida a veículos específicos",
+        "Conversão à direita da bicicleta motorizada (Sistema direto)",
+        "Área de estacionamento com tempo limitado"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 29,
+      "type": "regulatory",
+      "meaning_en": "Minimum permitted speed",
+      "meaning_por": "Velocidade mínima permitida",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_324_(50).svg",
+      "answers_en": [
+        "Minimum permitted speed",
+        "Roundabout with clockwise circulation",
+        "Stop line"
+      ],
+      "answers_por": [
+        "Velocidade mínima permitida",
+        "Rotatória com sentido circular à direita",
+        "Linha de parada"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 30,
+      "type": "regulatory",
+      "meaning_en": "Exclusive traffic for automobiles (high-speed national highway or vehicle-exclusive road)",
+      "meaning_por": "Circulação exclusiva de automóveis",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_325.svg",
+      "answers_en": [
+        "Exclusive traffic for automobiles (high-speed national highway or vehicle-exclusive road)",
+        "Maximum permitted speed",
+        "No traffic (road closed)"
+      ],
+      "answers_por": [
+        "Circulação exclusiva de automóveis",
+        "Velocidade máxima permitida",
+        "Trânsito proibido"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 31,
+      "type": "regulatory",
+      "meaning_en": "Exclusive traffic for bicycles",
+      "meaning_por": "Circulação exclusiva de bicicletas",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_325-2.svg",
+      "answers_en": [
+        "Exclusive traffic for bicycles",
+        "Vehicles carrying dangerous cargo are prohibited",
+        "Route designated for a tow vehicle to travel in the leftmost lane of the vehicle-exclusive road"
+      ],
+      "answers_por": [
+        "Circulação exclusiva de bicicletas",
+        "É proibido o trânsito de veículos com carga perigosa",
+        "Trajeto designado ao veículo de reboque trafegar na primeira pista de rolamento da esquerda da via exclusiva de veículos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 32,
+      "type": "regulatory",
+      "meaning_en": "Exclusive for pedestrians and bicycles",
+      "meaning_por": "Exclusivo para pedestres e bicicletas",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_325-3.svg",
+      "answers_en": [
+        "Exclusive for pedestrians and bicycles",
+        "Riding side by side is permitted",
+        "Designates the traffic lane for these vehicles"
+      ],
+      "answers_por": [
+        "Exclusivo para pedestres e bicicletas",
+        "É permitido transitar lado a lado",
+        "Determina a pista de rolamento dos veículos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 33,
+      "type": "regulatory",
+      "meaning_en": "Exclusive for pedestrians (roads exclusively or designated for pedestrians)",
+      "meaning_por": "Exclusivo para pedestres",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_325-4.svg",
+      "answers_en": [
+        "Exclusive for pedestrians (roads exclusively or designated for pedestrians)",
+        "One-way for bicycles",
+        "Vehicle traffic prohibited, except motorcycles"
+      ],
+      "answers_por": [
+        "Exclusivo para pedestres",
+        "Sentido único para bicicletas",
+        "É proibido o trânsito de veículos, exceto motocicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 34,
+      "type": "regulatory",
+      "meaning_en": "One-way traffic",
+      "meaning_por": "Sentido único",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/9/91/Japan_road_sign_326-A-L.svg",
+      "answers_en": [
+        "One-way traffic",
+        "Advance boundary notice",
+        "Route designated for a tow vehicle to travel in the leftmost lane of the vehicle-exclusive road"
+      ],
+      "answers_por": [
+        "Sentido único",
+        "Aviso de delimitação",
+        "Trajeto designado ao veículo de reboque trafegar na primeira pista de rolamento da esquerda da via exclusiva de veículos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 35,
+      "type": "regulatory",
+      "meaning_en": "One-way for bicycles",
+      "meaning_por": "Sentido único para bicicletas",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Japan_road_sign_326-2-A-L.svg",
+      "answers_en": [
+        "One-way for bicycles",
+        "Large bus traffic is prohibited",
+        "Stretch where sounding the horn is required for motor vehicles and trams"
+      ],
+      "answers_por": [
+        "Sentido único para bicicletas",
+        "É proibido o trânsito de ônibus de grande porte",
+        "Trecho de acionar a buzina"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 36,
+      "type": "regulatory",
+      "meaning_en": "Designates the traffic lane for these vehicles",
+      "meaning_por": "Determina a pista de rolamento dos veículos",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_(Vehicle_Passing_Division).svg",
+      "answers_en": [
+        "Designates the traffic lane for these vehicles",
+        "Slow down",
+        "Advance boundary notice"
+      ],
+      "answers_por": [
+        "Determina a pista de rolamento dos veículos",
+        "Devagar",
+        "Aviso de delimitação"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 37,
+      "type": "regulatory",
+      "meaning_en": "Designates the traffic lane for specific motorized vehicle types",
+      "meaning_por": "Determina a pista de rolamento dos veículos motorizados de tipo específico",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_327-2.svg",
+      "answers_en": [
+        "Designates the traffic lane for specific motorized vehicle types",
+        "Right turn for motorized bicycles (direct system)",
+        "Pedestrians are prohibited from crossing"
+      ],
+      "answers_por": [
+        "Determina a pista de rolamento dos veículos motorizados de tipo específico",
+        "Conversão à direita da bicicleta motorizada (Sistema direto)",
+        "É proibido ao pedestre atravessar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 38,
+      "type": "regulatory",
+      "meaning_en": "Designates the traffic lane for trailers on high-speed expressways",
+      "meaning_por": "Determina a pista de rolamento dos reboques nas auto-estradas de alta velocidade",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_327-3.svg",
+      "answers_en": [
+        "Designates the traffic lane for trailers on high-speed expressways",
+        "Riding side by side is permitted",
+        "One-way traffic"
+      ],
+      "answers_por": [
+        "Determina a pista de rolamento dos reboques nas auto-estradas de alta velocidade",
+        "É permitido transitar lado a lado",
+        "Sentido único"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 39,
+      "type": "regulatory",
+      "meaning_en": "Exclusive traffic lane",
+      "meaning_por": "Pista de rolamento exclusiva",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_327-4.svg",
+      "answers_en": [
+        "Exclusive traffic lane",
+        "Vehicle access is prohibited",
+        "Priority road ahead"
+      ],
+      "answers_por": [
+        "Pista de rolamento exclusiva",
+        "É proibido o acesso de veículos",
+        "Adiante via preferencial"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 40,
+      "type": "regulatory",
+      "meaning_en": "Exclusive lane for common bicycles",
+      "meaning_por": "Faixa exclusiva para bicicletas comuns",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_327-4-2.svg",
+      "answers_en": [
+        "Exclusive lane for common bicycles",
+        "Designates the traffic lane for specific motorized vehicle types",
+        "Combined pedestrian and bicycle crossing"
+      ],
+      "answers_por": [
+        "Faixa exclusiva para bicicletas comuns",
+        "Determina a pista de rolamento dos veículos motorizados de tipo específico",
+        "Faixa de travessia de pedestres e de bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 41,
+      "type": "regulatory",
+      "meaning_en": "Priority traffic lane for buses",
+      "meaning_por": "Pista de rolamento de prioridade para ônibus",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_327-5.svg",
+      "answers_en": [
+        "Priority traffic lane for buses",
+        "Exclusive traffic lane",
+        "Vehicle access is prohibited"
+      ],
+      "answers_por": [
+        "Pista de rolamento de prioridade para ônibus",
+        "Pista de rolamento exclusiva",
+        "É proibido o acesso de veículos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 42,
+      "type": "regulatory",
+      "meaning_en": "Route designated for a tow vehicle to travel in the leftmost lane of the vehicle-exclusive road",
+      "meaning_por": "Trajeto designado ao veículo de reboque trafegar na primeira pista de rolamento da esquerda da via exclusiva de veículos",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_327-6.svg",
+      "answers_en": [
+        "Route designated for a tow vehicle to travel in the leftmost lane of the vehicle-exclusive road",
+        "Stop line",
+        "Stopping is permitted"
+      ],
+      "answers_por": [
+        "Trajeto designado ao veículo de reboque trafegar na primeira pista de rolamento da esquerda da via exclusiva de veículos",
+        "Linha de parada",
+        "É permitido parar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 43,
+      "type": "regulatory",
+      "meaning_en": "Marks the separation of traffic lanes by direction",
+      "meaning_por": "Determina a separação das pistas de rolamento por sentido",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_327-7-A.svg",
+      "answers_en": [
+        "Marks the separation of traffic lanes by direction",
+        "Combined pedestrian and bicycle crossing",
+        "Motorcycle and moped traffic is prohibited"
+      ],
+      "answers_por": [
+        "Determina a separação das pistas de rolamento por sentido",
+        "Faixa de travessia de pedestres e de bicicletas",
+        "É proibido o trânsito de motocicletas e bicicletas motorizadas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 44,
+      "type": "regulatory",
+      "meaning_en": "Right turn for motorized bicycles (two-stage)",
+      "meaning_por": "Conversão à direita da bicicleta motorizada (2 etapas)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_327-8.svg",
+      "answers_en": [
+        "Right turn for motorized bicycles (two-stage)",
+        "Center dividing line",
+        "Slow down"
+      ],
+      "answers_por": [
+        "Conversão à direita da bicicleta motorizada (2 etapas)",
+        "Linha de divisão central",
+        "Devagar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 45,
+      "type": "regulatory",
+      "meaning_en": "Right turn for motorized bicycles (direct system)",
+      "meaning_por": "Conversão à direita da bicicleta motorizada (Sistema direto)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_327-9.svg",
+      "answers_en": [
+        "Right turn for motorized bicycles (direct system)",
+        "Bicycle traffic is prohibited",
+        "Motorcycle and moped traffic is prohibited"
+      ],
+      "answers_por": [
+        "Conversão à direita da bicicleta motorizada (Sistema direto)",
+        "É proibido o trânsito de bicicletas",
+        "É proibido o trânsito de motocicletas e bicicletas motorizadas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 46,
+      "type": "regulatory",
+      "meaning_en": "Roundabout with clockwise circulation",
+      "meaning_por": "Rotatória com sentido circular à direita",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_327-10.svg",
+      "answers_en": [
+        "Roundabout with clockwise circulation",
+        "Vehicle traffic is prohibited",
+        "Angled parking"
+      ],
+      "answers_por": [
+        "Rotatória com sentido circular à direita",
+        "É proibido o trânsito de veículos",
+        "Estacionamento em ângulo"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 47,
+      "type": "regulatory",
+      "meaning_en": "Parallel parking",
+      "meaning_por": "Estacionamento paralelo",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_327-10.svg",
+      "answers_en": [
+        "Parallel parking",
+        "Large bus traffic is prohibited",
+        "Stretch where sounding the horn is required for motor vehicles and trams"
+      ],
+      "answers_por": [
+        "Estacionamento paralelo",
+        "É proibido o trânsito de ônibus de grande porte",
+        "Trecho de acionar a buzina"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 48,
+      "type": "regulatory",
+      "meaning_en": "Right-angle parking",
+      "meaning_por": "Estacionamento em ângulo reto",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_327-11.svg",
+      "answers_en": [
+        "Right-angle parking",
+        "Combined pedestrian and bicycle crossing",
+        "Priority traffic lane for buses"
+      ],
+      "answers_por": [
+        "Estacionamento em ângulo reto",
+        "Faixa de travessia de pedestres e de bicicletas",
+        "Pista de rolamento de prioridade para ônibus"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 49,
+      "type": "regulatory",
+      "meaning_en": "Angled parking",
+      "meaning_por": "Estacionamento em ângulo",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_327-12.svg",
+      "answers_en": [
+        "Angled parking",
+        "Exclusive for pedestrians and bicycles",
+        "Vehicle access is prohibited"
+      ],
+      "answers_por": [
+        "Estacionamento em ângulo",
+        "Exclusivo para pedestres e bicicletas",
+        "É proibido o acesso de veículos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 50,
+      "type": "regulatory",
+      "meaning_en": "Sound horn",
+      "meaning_por": "Buzine",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_328.svg",
+      "answers_en": [
+        "Sound horn",
+        "Priority road",
+        "Advance boundary notice"
+      ],
+      "answers_por": [
+        "Buzine",
+        "Via preferencial",
+        "Aviso de delimitação"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 51,
+      "type": "regulatory",
+      "meaning_en": "Stretch where sounding the horn is required for motor vehicles and trams",
+      "meaning_por": "Trecho de acionar a buzina",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/b1.png",
+      "answers_en": [
+        "Stretch where sounding the horn is required for motor vehicles and trams",
+        "Vehicle traffic is prohibited",
+        "Crossing into the right lane to overtake is prohibited"
+      ],
+      "answers_por": [
+        "Trecho de acionar a buzina",
+        "É proibido o trânsito de veículos",
+        "É proibido transitar transpondo a pista da direita para ultrapassagem"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 52,
+      "type": "regulatory",
+      "meaning_en": "Slow down",
+      "meaning_por": "Devagar",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_329-B.svg",
+      "answers_en": [
+        "Slow down",
+        "Parking exclusive for the elderly, etc.",
+        "Designates the traffic lane for trailers on high-speed expressways"
+      ],
+      "answers_por": [
+        "Devagar",
+        "Estacionamento exclusivo para idosos, etc.",
+        "Determina a pista de rolamento dos reboques nas auto-estradas de alta velocidade"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 53,
+      "type": "regulatory",
+      "meaning_en": "Priority road ahead",
+      "meaning_por": "Adiante via preferencial",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_329-2.svg",
+      "answers_en": [
+        "Priority road ahead",
+        "Maximum permitted speed",
+        "Slow down"
+      ],
+      "answers_por": [
+        "Adiante via preferencial",
+        "Velocidade máxima permitida",
+        "Devagar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 54,
+      "type": "regulatory",
+      "meaning_en": "Stop",
+      "meaning_por": "Pare",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_330-B.svg",
+      "answers_en": [
+        "Stop",
+        "Maximum permitted height",
+        "Large bus traffic is prohibited"
+      ],
+      "answers_por": [
+        "Pare",
+        "Altura máxima permitida",
+        "É proibido o trânsito de ônibus de grande porte"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 55,
+      "type": "regulatory",
+      "meaning_en": "Pedestrian traffic is prohibited",
+      "meaning_por": "É proibido o trânsito de pedestres",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_331.svg",
+      "answers_en": [
+        "Pedestrian traffic is prohibited",
+        "Parking is permitted",
+        "Right turn for motorized bicycles (direct system)"
+      ],
+      "answers_por": [
+        "É proibido o trânsito de pedestres",
+        "É permitido estacionar",
+        "Conversão à direita da bicicleta motorizada (Sistema direto)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 56,
+      "type": "regulatory",
+      "meaning_en": "Pedestrians are prohibited from crossing",
+      "meaning_por": "É proibido ao pedestre atravessar",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_332.svg",
+      "answers_en": [
+        "Pedestrians are prohibited from crossing",
+        "Exclusive for pedestrians (roads exclusively or designated for pedestrians)",
+        "Designates the traffic lane for trailers on high-speed expressways"
+      ],
+      "answers_por": [
+        "É proibido ao pedestre atravessar",
+        "Exclusivo para pedestres",
+        "Determina a pista de rolamento dos reboques nas auto-estradas de alta velocidade"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 57,
+      "type": "regulatory",
+      "meaning_en": "Riding side by side is permitted",
+      "meaning_por": "É permitido transitar lado a lado",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_401.svg",
+      "answers_en": [
+        "Riding side by side is permitted",
+        "Large and standard motorcycles are prohibited from carrying a passenger",
+        "Combined pedestrian and bicycle crossing"
+      ],
+      "answers_por": [
+        "É permitido transitar lado a lado",
+        "É proibido o trânsito de motocicleta grande e comum com passageiro",
+        "Faixa de travessia de pedestres e de bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 58,
+      "type": "regulatory",
+      "meaning_en": "Travel over the tram tracks is permitted",
+      "meaning_por": "É permitido transitar sobre os trilhos",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Japan_road_sign_402.svg",
+      "answers_en": [
+        "Travel over the tram tracks is permitted",
+        "Bicycle traffic is prohibited",
+        "One-way traffic"
+      ],
+      "answers_por": [
+        "É permitido transitar sobre os trilhos",
+        "É proibido o trânsito de bicicletas",
+        "Sentido único"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 59,
+      "type": "regulatory",
+      "meaning_en": "Parking exclusive for the elderly, etc.",
+      "meaning_por": "Estacionamento exclusivo para idosos, etc.",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/pi.png",
+      "answers_en": [
+        "Parking exclusive for the elderly, etc.",
+        "Pedestrian traffic is prohibited",
+        "Traffic outside the indicated direction is prohibited — follow only the direction shown by the arrow"
+      ],
+      "answers_por": [
+        "Estacionamento exclusivo para idosos, etc.",
+        "É proibido o trânsito de pedestres",
+        "É proibido o trânsito fora do indicado. Siga somente no sentido indicado pela seta direcional"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 60,
+      "type": "regulatory",
+      "meaning_en": "Parking is permitted",
+      "meaning_por": "É permitido estacionar",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Japanese_Road_sign_%28Parking_lot_A%2C_Parking_permitted%29.svg",
+      "answers_en": [
+        "Parking is permitted",
+        "Safety zone",
+        "Exclusive traffic for bicycles"
+      ],
+      "answers_por": [
+        "É permitido estacionar",
+        "Zona de segurança",
+        "Circulação exclusiva de bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 61,
+      "type": "regulatory",
+      "meaning_en": "Stopping exclusive for the elderly, etc.",
+      "meaning_por": "Parada exclusiva para idosos, etc.",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/pai.png",
+      "answers_en": [
+        "Stopping exclusive for the elderly, etc.",
+        "Right-angle parking",
+        "Riding side by side is permitted"
+      ],
+      "answers_por": [
+        "Parada exclusiva para idosos, etc.",
+        "Estacionamento em ângulo reto",
+        "É permitido transitar lado a lado"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 62,
+      "type": "regulatory",
+      "meaning_en": "Stopping is permitted",
+      "meaning_por": "É permitido parar",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_404.svg",
+      "answers_en": [
+        "Stopping is permitted",
+        "Exclusive for pedestrians (roads exclusively or designated for pedestrians)",
+        "Stop line"
+      ],
+      "answers_por": [
+        "É permitido parar",
+        "Exclusivo para pedestres",
+        "Linha de parada"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 63,
+      "type": "regulatory",
+      "meaning_en": "Priority road",
+      "meaning_por": "Via preferencial",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_405.svg",
+      "answers_en": [
+        "Priority road",
+        "Parking is permitted",
+        "Crossing the road is prohibited (except to turn left into/out of a facility on the road)"
+      ],
+      "answers_por": [
+        "Via preferencial",
+        "É permitido estacionar",
+        "Proibido atravessar a pista"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 64,
+      "type": "regulatory",
+      "meaning_en": "Center dividing line",
+      "meaning_por": "Linha de divisão central",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_406.svg",
+      "answers_en": [
+        "Center dividing line",
+        "Pedestrian crossing",
+        "Light vehicle traffic is prohibited, except bicycles"
+      ],
+      "answers_por": [
+        "Linha de divisão central",
+        "Faixa de travessia de pedestres",
+        "É proibido o trânsito de veículos leves, exceto bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 65,
+      "type": "regulatory",
+      "meaning_en": "Stop line",
+      "meaning_por": "Linha de parada",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/2/24/Japanese_road_sign_406-2.svg",
+      "answers_en": [
+        "Stop line",
+        "Parallel parking",
+        "Maximum permitted weight"
+      ],
+      "answers_por": [
+        "Linha de parada",
+        "Estacionamento paralelo",
+        "Peso máximo permitido"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 66,
+      "type": "regulatory",
+      "meaning_en": "Pedestrian crossing",
+      "meaning_por": "Faixa de travessia de pedestres",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/6/62/Japan_road_sign_407-A.svg",
+      "answers_en": [
+        "Pedestrian crossing",
+        "Travel over the tram tracks is permitted",
+        "Minimum permitted speed"
+      ],
+      "answers_por": [
+        "Faixa de travessia de pedestres",
+        "É permitido transitar sobre os trilhos",
+        "Velocidade mínima permitida"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 67,
+      "type": "regulatory",
+      "meaning_en": "Bicycle crossing",
+      "meaning_por": "Faixa de travessia de bicicletas",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Japan_road_sign_407-2.svg",
+      "answers_en": [
+        "Bicycle crossing",
+        "Safety zone",
+        "Motorcycle and moped traffic is prohibited"
+      ],
+      "answers_por": [
+        "Faixa de travessia de bicicletas",
+        "Zona de segurança",
+        "É proibido o trânsito de motocicletas e bicicletas motorizadas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 68,
+      "type": "regulatory",
+      "meaning_en": "Combined pedestrian and bicycle crossing",
+      "meaning_por": "Faixa de travessia de pedestres e de bicicletas",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Japan_road_sign_407-3.svg",
+      "answers_en": [
+        "Combined pedestrian and bicycle crossing",
+        "Maximum permitted speed",
+        "Parking is permitted"
+      ],
+      "answers_por": [
+        "Faixa de travessia de pedestres e de bicicletas",
+        "Velocidade máxima permitida",
+        "É permitido estacionar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 69,
+      "type": "regulatory",
+      "meaning_en": "Safety zone",
+      "meaning_por": "Zona de segurança",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_408.svg",
+      "answers_en": [
+        "Safety zone",
+        "Vehicles without tire chains are prohibited (chains required)",
+        "Travel over the tram tracks is permitted"
+      ],
+      "answers_por": [
+        "Zona de segurança",
+        "Proibido o trânsito de veículos sem correntes atreladas às rodas",
+        "É permitido transitar sobre os trilhos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 70,
+      "type": "regulatory",
+      "meaning_en": "Advance boundary notice",
+      "meaning_por": "Aviso de delimitação",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_road_sign_409-A.svg",
+      "answers_en": [
+        "Advance boundary notice",
+        "Trucks exceeding the specified weight limit are prohibited",
+        "Maximum permitted width"
+      ],
+      "answers_por": [
+        "Aviso de delimitação",
+        "É proibido o trânsito de caminhões que excedam o limite do peso especificado",
+        "Largura máxima permitida"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 71,
+      "type": "auxiliary",
+      "meaning_en": "Distances and routes — indicates the distances and stretches the main regulation applies to",
+      "meaning_por": "Distâncias e trajetos",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux1.jpeg",
+      "answers_en": [
+        "Distances and routes — indicates the distances and stretches the main regulation applies to",
+        "Within the area/route — indicates the vehicle is already inside the regulated area or stretch",
+        "Free space — indicates the clear space until the start of the regulated stretch"
+      ],
+      "answers_por": [
+        "Distâncias e trajetos",
+        "Dentro da área e trajeto",
+        "Espaço livre"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 72,
+      "type": "auxiliary",
+      "meaning_en": "Day and time — indicates the day and time the main sign's regulation is in effect",
+      "meaning_por": "Dia e hora",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux2.jpeg",
+      "answers_en": [
+        "Day and time — indicates the day and time the main sign's regulation is in effect",
+        "Caution — general warning, no specific hazard indicated",
+        "Legend of the plate indicating that turning left is permitted regardless of the traffic light signal"
+      ],
+      "answers_por": [
+        "Dia e hora",
+        "Cuidado",
+        "Legenda da placa que indica que se pode dobrar à esquerda, independentemente da sinalização semafórica"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 73,
+      "type": "auxiliary",
+      "meaning_en": "Vehicle types — indicates the vehicle types affected by the main sign's regulation",
+      "meaning_por": "Tipos de veículos",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux3.jpeg",
+      "answers_en": [
+        "Vehicle types — indicates the vehicle types affected by the main sign's regulation",
+        "Legend of the plate indicating there is a parking ticket dispenser",
+        "Caution — level crossing"
+      ],
+      "answers_por": [
+        "Tipos de veículos",
+        "Legenda da placa que indica que há expedidora de bilhete de estacionamento",
+        "Cuidado - Passagem de nível"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 74,
+      "type": "auxiliary",
+      "meaning_en": "Free space — indicates the clear space until the start of the regulated stretch",
+      "meaning_por": "Espaço livre",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_504.svg",
+      "answers_en": [
+        "Free space — indicates the clear space until the start of the regulated stretch",
+        "Direction — indicates the direction of the destination or location signposted",
+        "Caution — level crossing"
+      ],
+      "answers_por": [
+        "Espaço livre",
+        "Direção",
+        "Cuidado - Passagem de nível"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 75,
+      "type": "auxiliary",
+      "meaning_en": "Parking time limit",
+      "meaning_por": "Limitação do tempo de estacionamento",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux4.jpeg",
+      "answers_en": [
+        "Parking time limit",
+        "Legend of the plate indicating there is a parking ticket dispenser",
+        "Caution — animals"
+      ],
+      "answers_por": [
+        "Limitação do tempo de estacionamento",
+        "Legenda da placa que indica que há expedidora de bilhete de estacionamento",
+        "Cuidado - Animais"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 76,
+      "type": "auxiliary",
+      "meaning_en": "Start — marks the start of the stretch where the regulation indicated on the sign takes effect",
+      "meaning_por": "Início",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux5.jpeg",
+      "answers_en": [
+        "Start — marks the start of the stretch where the regulation indicated on the sign takes effect",
+        "Distances and routes — indicates the distances and stretches the main regulation applies to",
+        "School route"
+      ],
+      "answers_por": [
+        "Início",
+        "Distâncias e trajetos",
+        "Caminho escolar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 77,
+      "type": "auxiliary",
+      "meaning_en": "Within the area/route — indicates the vehicle is already inside the regulated area or stretch",
+      "meaning_por": "Dentro da área e trajeto",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux6.jpeg",
+      "answers_en": [
+        "Within the area/route — indicates the vehicle is already inside the regulated area or stretch",
+        "Locality names — indicates the name of nearby localities",
+        "Day and time — indicates the day and time the main sign's regulation is in effect"
+      ],
+      "answers_por": [
+        "Dentro da área e trajeto",
+        "Nome de localidades",
+        "Dia e hora"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 78,
+      "type": "auxiliary",
+      "meaning_en": "End — marks the end of the stretch where the regulation was in effect",
+      "meaning_por": "Término",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux7.jpeg",
+      "answers_en": [
+        "End — marks the end of the stretch where the regulation was in effect",
+        "Start — marks the start of the stretch where the regulation indicated on the sign takes effect",
+        "Caution — level crossing"
+      ],
+      "answers_por": [
+        "Término",
+        "Início",
+        "Cuidado - Passagem de nível"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 79,
+      "type": "auxiliary",
+      "meaning_en": "School route",
+      "meaning_por": "Caminho escolar",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Japan_road_sign_508.svg",
+      "answers_en": [
+        "School route",
+        "Regulation legend — written caption explaining the regulation indicated by the main sign",
+        "Start — marks the start of the stretch where the regulation indicated on the sign takes effect"
+      ],
+      "answers_por": [
+        "Caminho escolar",
+        "Legenda da regulamentação",
+        "Início"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 80,
+      "type": "auxiliary",
+      "meaning_en": "Caution — level crossing",
+      "meaning_por": "Cuidado - Passagem de nível",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Japan_road_sign_509-2.svg",
+      "answers_en": [
+        "Caution — level crossing",
+        "Caution — general warning, no specific hazard indicated",
+        "Legend of the signal-related plate indicating the specific way to cross (pedestrians only, diagonal crossing only, bicycle+pedestrian only, bus only)"
+      ],
+      "answers_por": [
+        "Cuidado - Passagem de nível",
+        "Cuidado",
+        "Legenda da placa dos semáforos que indica a forma específica de transitar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 81,
+      "type": "auxiliary",
+      "meaning_en": "Caution — side wind",
+      "meaning_por": "Cuidado - Vento lateral",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/4/49/Japan_road_sign_509-3.svg",
+      "answers_en": [
+        "Caution — side wind",
+        "End — marks the end of the stretch where the regulation was in effect",
+        "Legend of the plate indicating the area where the police or traffic guard install the wheel immobilization device"
+      ],
+      "answers_por": [
+        "Cuidado - Vento lateral",
+        "Término",
+        "Legenda da placa que indica a área onde o policial ou guarda de trânsito instalam o dispositivo de imobilização das rodas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 82,
+      "type": "auxiliary",
+      "meaning_en": "Caution — animals",
+      "meaning_por": "Cuidado - Animais",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Japan_road_sign_509-4.svg",
+      "answers_en": [
+        "Caution — animals",
+        "Distances and routes — indicates the distances and stretches the main regulation applies to",
+        "Regulation legend — written caption explaining the regulation indicated by the main sign"
+      ],
+      "answers_por": [
+        "Cuidado - Animais",
+        "Distâncias e trajetos",
+        "Legenda da regulamentação"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 83,
+      "type": "auxiliary",
+      "meaning_en": "Caution — general warning, no specific hazard indicated",
+      "meaning_por": "Cuidado",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/0/02/Japan_road_sign_509-5.svg",
+      "answers_en": [
+        "Caution — general warning, no specific hazard indicated",
+        "Day and time — indicates the day and time the main sign's regulation is in effect",
+        "Regulation legend — written caption explaining the regulation indicated by the main sign"
+      ],
+      "answers_por": [
+        "Cuidado",
+        "Dia e hora",
+        "Legenda da regulamentação"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 84,
+      "type": "auxiliary",
+      "meaning_en": "Caution items — details additional caution items related to the main sign",
+      "meaning_por": "Itens de cuidado",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux8.jpeg",
+      "answers_en": [
+        "Caution items — details additional caution items related to the main sign",
+        "Legend of the signal-related plate indicating the specific way to cross (pedestrians only, diagonal crossing only, bicycle+pedestrian only, bus only)",
+        "Caution — level crossing"
+      ],
+      "answers_por": [
+        "Itens de cuidado",
+        "Legenda da placa dos semáforos que indica a forma específica de transitar",
+        "Cuidado - Passagem de nível"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 85,
+      "type": "auxiliary",
+      "meaning_en": "Regulation legend — written caption explaining the regulation indicated by the main sign",
+      "meaning_por": "Legenda da regulamentação",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/aux9.jpeg",
+      "answers_en": [
+        "Regulation legend — written caption explaining the regulation indicated by the main sign",
+        "School route",
+        "Caution — level crossing"
+      ],
+      "answers_por": [
+        "Legenda da regulamentação",
+        "Caminho escolar",
+        "Cuidado - Passagem de nível"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 86,
+      "type": "auxiliary",
+      "meaning_en": "Direction — indicates the direction of the destination or location signposted",
+      "meaning_por": "Direção",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_511.svg",
+      "answers_en": [
+        "Direction — indicates the direction of the destination or location signposted",
+        "Legend of the plate indicating there is a parking ticket dispenser",
+        "Caution items — details additional caution items related to the main sign"
+      ],
+      "answers_por": [
+        "Direção",
+        "Legenda da placa que indica que há expedidora de bilhete de estacionamento",
+        "Itens de cuidado"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 87,
+      "type": "auxiliary",
+      "meaning_en": "Locality names — indicates the name of nearby localities",
+      "meaning_por": "Nome de localidades",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_512.svg",
+      "answers_en": [
+        "Locality names — indicates the name of nearby localities",
+        "Legend of the plate indicating the area where the police or traffic guard install the wheel immobilization device",
+        "Parking time limit"
+      ],
+      "answers_por": [
+        "Nome de localidades",
+        "Legenda da placa que indica a área onde o policial ou guarda de trânsito instalam o dispositivo de imobilização das rodas",
+        "Limitação do tempo de estacionamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 88,
+      "type": "informative",
+      "meaning_en": "Indicates the entrance to a high-speed expressway toll road",
+      "meaning_por": "Indicação da entrada na auto-estrada de alta velocidade",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf1.jpeg",
+      "answers_en": [
+        "Indicates the entrance to a high-speed expressway toll road",
+        "Destination and distance",
+        "Slow traffic lane"
+      ],
+      "answers_por": [
+        "Indicação da entrada na auto-estrada de alta velocidade",
+        "Destino e distância",
+        "Pista para tráfego lento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 89,
+      "type": "informative",
+      "meaning_en": "Indicates the entrance to a high-speed expressway",
+      "meaning_por": "Indicação da entrada na auto-estrada de alta velocidade",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/8/81/Japanese_Road_sign_%28Notice_of_entrance%29.svg",
+      "answers_en": [
+        "Indicates the entrance to a high-speed expressway",
+        "National route number (ordinary national road)",
+        "Emergency telephone"
+      ],
+      "answers_por": [
+        "Indicação da entrada na auto-estrada de alta velocidade",
+        "Número da rodovia nacional",
+        "Telefone de emergência"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 90,
+      "type": "informative",
+      "meaning_en": "Destination and distance",
+      "meaning_por": "Destino e distância",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf2.jpeg",
+      "answers_en": [
+        "Destination and distance",
+        "Emergency telephone",
+        "Emergency stopping bay"
+      ],
+      "answers_por": [
+        "Destino e distância",
+        "Telefone de emergência",
+        "Faixa de parada de emergência"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 91,
+      "type": "informative",
+      "meaning_en": "Destination and traffic lane",
+      "meaning_por": "Destino e pista de rolamento",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf3.jpeg",
+      "answers_en": [
+        "Destination and traffic lane",
+        "Exit",
+        "Tram stop"
+      ],
+      "answers_por": [
+        "Destino e pista de rolamento",
+        "Saída",
+        "Parada de bonde"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 92,
+      "type": "informative",
+      "meaning_en": "Designation of destination by traffic lane",
+      "meaning_por": "Designação de destino da pista de tráfego",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf4.jpeg",
+      "answers_en": [
+        "Designation of destination by traffic lane",
+        "Destination and distance",
+        "Indicates the entrance to a high-speed expressway toll road"
+      ],
+      "answers_por": [
+        "Designação de destino da pista de tráfego",
+        "Destino e distância",
+        "Indicação da entrada na auto-estrada de alta velocidade"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 93,
+      "type": "informative",
+      "meaning_en": "Names of roads, destination, and direction",
+      "meaning_por": "Nome das vias, destino e direção",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Japanese_Road_sign_108-3.svg",
+      "answers_en": [
+        "Names of roads, destination, and direction",
+        "Indicates the entrance to a high-speed expressway",
+        "Parking area"
+      ],
+      "answers_por": [
+        "Nome das vias, destino e direção",
+        "Indicação da entrada na auto-estrada de alta velocidade",
+        "Área de estacionamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 94,
+      "type": "informative",
+      "meaning_en": "Advance notice of an exit, its destinations, and lane",
+      "meaning_por": "Aviso de saída no destino e pista de tráfego",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf5.jpeg",
+      "answers_en": [
+        "Advance notice of an exit, its destinations, and lane",
+        "Destination and traffic lane",
+        "National route number (ordinary national road)"
+      ],
+      "answers_por": [
+        "Aviso de saída no destino e pista de tráfego",
+        "Destino e pista de rolamento",
+        "Número da rodovia nacional"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 95,
+      "type": "informative",
+      "meaning_en": "Destination and exit",
+      "meaning_por": "Destino e saída",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf6.jpeg",
+      "answers_en": [
+        "Destination and exit",
+        "Emergency stopping bay",
+        "Refuge/shelter area"
+      ],
+      "answers_por": [
+        "Destino e saída",
+        "Faixa de parada de emergência",
+        "Refúgio"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 96,
+      "type": "informative",
+      "meaning_en": "Exit",
+      "meaning_por": "Saída",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf7.jpeg",
+      "answers_en": [
+        "Exit",
+        "Slope/incline pedestrian walkway",
+        "Indicates the entrance to a high-speed expressway toll road"
+      ],
+      "answers_por": [
+        "Saída",
+        "Caminho de ladeira",
+        "Indicação da entrada na auto-estrada de alta velocidade"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 97,
+      "type": "informative",
+      "meaning_en": "Service areas",
+      "meaning_por": "Áreas de serviço",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf8.jpeg",
+      "answers_en": [
+        "Service areas",
+        "Advance notice of an exit, its destinations, and lane",
+        "Designation of destination by traffic lane"
+      ],
+      "answers_por": [
+        "Áreas de serviço",
+        "Aviso de saída no destino e pista de tráfego",
+        "Designação de destino da pista de tráfego"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 98,
+      "type": "informative",
+      "meaning_en": "Emergency telephone",
+      "meaning_por": "Telefone de emergência",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_(Emergency_telephone).svg",
+      "answers_en": [
+        "Emergency telephone",
+        "Destination and exit",
+        "Indicates the entrance to a high-speed expressway toll road"
+      ],
+      "answers_por": [
+        "Telefone de emergência",
+        "Destino e saída",
+        "Indicação da entrada na auto-estrada de alta velocidade"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 99,
+      "type": "informative",
+      "meaning_en": "Refuge/shelter area",
+      "meaning_por": "Refúgio",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_116-3.svg",
+      "answers_en": [
+        "Refuge/shelter area",
+        "Advance notice of an exit, its destinations, and lane",
+        "Destination and traffic lane"
+      ],
+      "answers_por": [
+        "Refúgio",
+        "Aviso de saída no destino e pista de tráfego",
+        "Destino e pista de rolamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 100,
+      "type": "informative",
+      "meaning_en": "Emergency stopping bay",
+      "meaning_por": "Faixa de parada de emergência",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_(Emergency_parking_space).svg",
+      "answers_en": [
+        "Emergency stopping bay",
+        "Slope/incline pedestrian walkway",
+        "Exit"
+      ],
+      "answers_por": [
+        "Faixa de parada de emergência",
+        "Caminho de ladeira",
+        "Saída"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 101,
+      "type": "informative",
+      "meaning_en": "Parking area",
+      "meaning_por": "Área de estacionamento",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf9.jpeg",
+      "answers_en": [
+        "Parking area",
+        "Emergency stopping bay",
+        "Tram stop"
+      ],
+      "answers_por": [
+        "Área de estacionamento",
+        "Faixa de parada de emergência",
+        "Parada de bonde"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 102,
+      "type": "informative",
+      "meaning_en": "Slow traffic lane",
+      "meaning_por": "Pista para tráfego lento",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_117-2-A.svg",
+      "answers_en": [
+        "Slow traffic lane",
+        "Names of roads, destination, and direction",
+        "National route number (ordinary national road)"
+      ],
+      "answers_por": [
+        "Pista para tráfego lento",
+        "Nome das vias, destino e direção",
+        "Número da rodovia nacional"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 103,
+      "type": "informative",
+      "meaning_en": "National route number (ordinary national road)",
+      "meaning_por": "Número da rodovia nacional",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf10.jpeg",
+      "answers_en": [
+        "National route number (ordinary national road)",
+        "Names of roads, destination, and direction",
+        "Emergency telephone"
+      ],
+      "answers_por": [
+        "Número da rodovia nacional",
+        "Nome das vias, destino e direção",
+        "Telefone de emergência"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 104,
+      "type": "informative",
+      "meaning_en": "Provincial route number",
+      "meaning_por": "Número da rodovia provincial",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf11.jpeg",
+      "answers_en": [
+        "Provincial route number",
+        "Bus stop",
+        "Slope/incline pedestrian walkway"
+      ],
+      "answers_por": [
+        "Número da rodovia provincial",
+        "Parada de ônibus",
+        "Caminho de ladeira"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 105,
+      "type": "informative",
+      "meaning_en": "Popular/common name of the road",
+      "meaning_por": "Nome popular das vias",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/inf12.jpeg",
+      "answers_en": [
+        "Popular/common name of the road",
+        "Destination and distance",
+        "Service areas"
+      ],
+      "answers_por": [
+        "Nome popular das vias",
+        "Destino e distância",
+        "Áreas de serviço"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 106,
+      "type": "informative",
+      "meaning_en": "Slope/incline pedestrian walkway",
+      "meaning_por": "Caminho de ladeira",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Road_sign_123-A.svg",
+      "answers_en": [
+        "Slope/incline pedestrian walkway",
+        "Designation of destination by traffic lane",
+        "Parking area"
+      ],
+      "answers_por": [
+        "Caminho de ladeira",
+        "Designação de destino da pista de tráfego",
+        "Área de estacionamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 107,
+      "type": "informative",
+      "meaning_en": "Bus stop",
+      "meaning_por": "Parada de ônibus",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/0/05/Japanese_Road_sign_124-A.svg",
+      "answers_en": [
+        "Bus stop",
+        "Parking area",
+        "Destination and traffic lane"
+      ],
+      "answers_por": [
+        "Parada de ônibus",
+        "Área de estacionamento",
+        "Destino e pista de rolamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 108,
+      "type": "informative",
+      "meaning_en": "Tram stop",
+      "meaning_por": "Parada de bonde",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Japanese_Road_sign_125-A.svg",
+      "answers_en": [
+        "Tram stop",
+        "Refuge/shelter area",
+        "Popular/common name of the road"
+      ],
+      "answers_por": [
+        "Parada de bonde",
+        "Refúgio",
+        "Nome popular das vias"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 109,
+      "type": "warning",
+      "meaning_en": "Crossroads ahead",
+      "meaning_por": "Cruzamento de vias",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_201-A.svg",
+      "answers_en": [
+        "Crossroads ahead",
+        "Merging traffic from the left",
+        "Right-angle curve ahead (right or left)"
+      ],
+      "answers_por": [
+        "Cruzamento de vias",
+        "Confluência à esquerda",
+        "Curva em ângulo reto à direita (esquerda)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 110,
+      "type": "warning",
+      "meaning_en": "Side road to the right ahead",
+      "meaning_por": "Via lateral à direita",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_201-B-R.svg",
+      "answers_en": [
+        "Side road to the right ahead",
+        "Wild animals crossing",
+        "Steep incline ahead (e.g. 10%)"
+      ],
+      "answers_por": [
+        "Via lateral à direita",
+        "Animais selvagens",
+        "Aclive de 10%"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 111,
+      "type": "warning",
+      "meaning_en": "T-intersection ahead",
+      "meaning_por": "Intersecção em \"T\"",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_201-C.svg",
+      "answers_en": [
+        "T-intersection ahead",
+        "Road narrows on the right (left)",
+        "Curve ahead (right or left)"
+      ],
+      "answers_por": [
+        "Intersecção em \"T\"",
+        "Estreitamento de pista à direita (esquerda)",
+        "Curva à direita (à esquerda)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 112,
+      "type": "warning",
+      "meaning_en": "Y-fork ahead",
+      "meaning_por": "Bifurcação em \"Y\"",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_201-D.svg",
+      "answers_en": [
+        "Y-fork ahead",
+        "Slippery road surface",
+        "Winding road ahead (right or left)"
+      ],
+      "answers_por": [
+        "Bifurcação em \"Y\"",
+        "Pista escorregadia",
+        "Curva sinuosa à direita (esquerda)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 113,
+      "type": "warning",
+      "meaning_en": "Roundabout ahead",
+      "meaning_por": "Intersecção em círculo",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_201-2.svg",
+      "answers_en": [
+        "Roundabout ahead",
+        "Road works ahead",
+        "Other hazards (generic warning, unspecified)"
+      ],
+      "answers_por": [
+        "Intersecção em círculo",
+        "Obras",
+        "Outros perigos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 114,
+      "type": "warning",
+      "meaning_en": "Curve ahead (right or left)",
+      "meaning_por": "Curva à direita (à esquerda)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_202-R.svg",
+      "answers_en": [
+        "Curve ahead (right or left)",
+        "Level crossing ahead",
+        "Y-fork ahead"
+      ],
+      "answers_por": [
+        "Curva à direita (à esquerda)",
+        "Passagem de nível",
+        "Bifurcação em \"Y\""
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 115,
+      "type": "warning",
+      "meaning_en": "Sharp curve ahead (right or left)",
+      "meaning_por": "Curva acentuada à direita (à esquerda)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_203-R.svg",
+      "answers_en": [
+        "Sharp curve ahead (right or left)",
+        "Crossroads ahead",
+        "Road works ahead"
+      ],
+      "answers_por": [
+        "Curva acentuada à direita (à esquerda)",
+        "Cruzamento de vias",
+        "Obras"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 116,
+      "type": "warning",
+      "meaning_en": "Sharp S-curve ahead (right then left)",
+      "meaning_por": "Curva acentuada em \"S\" à direita e à esquerda",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_204-R.svg",
+      "answers_en": [
+        "Sharp S-curve ahead (right then left)",
+        "Road narrows in the center",
+        "Wild animals crossing"
+      ],
+      "answers_por": [
+        "Curva acentuada em \"S\" à direita e à esquerda",
+        "Estreitamento de pista no centro",
+        "Animais selvagens"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 117,
+      "type": "warning",
+      "meaning_en": "Right-angle curve ahead (right or left)",
+      "meaning_por": "Curva em ângulo reto à direita (esquerda)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_205-R.svg",
+      "answers_en": [
+        "Right-angle curve ahead (right or left)",
+        "Steep incline ahead (e.g. 10%)",
+        "Crossroads ahead"
+      ],
+      "answers_por": [
+        "Curva em ângulo reto à direita (esquerda)",
+        "Aclive de 10%",
+        "Cruzamento de vias"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 118,
+      "type": "warning",
+      "meaning_en": "Winding road ahead (right or left)",
+      "meaning_por": "Curva sinuosa à direita (esquerda)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_206-R.svg",
+      "answers_en": [
+        "Winding road ahead (right or left)",
+        "Other hazards (generic warning, unspecified)",
+        "Merging traffic from the left"
+      ],
+      "answers_por": [
+        "Curva sinuosa à direita (esquerda)",
+        "Outros perigos",
+        "Confluência à esquerda"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 119,
+      "type": "warning",
+      "meaning_en": "Level crossing ahead",
+      "meaning_por": "Passagem de nível",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_207-A.svg",
+      "answers_en": [
+        "Level crossing ahead",
+        "Other hazards (generic warning, unspecified)",
+        "Crossroads ahead"
+      ],
+      "answers_por": [
+        "Passagem de nível",
+        "Outros perigos",
+        "Cruzamento de vias"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 120,
+      "type": "warning",
+      "meaning_en": "Area with a school, kindergarten, or nursery, etc.",
+      "meaning_por": "Área com escola, jardim de infância, creche, etc.",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_208.svg",
+      "answers_en": [
+        "Area with a school, kindergarten, or nursery, etc.",
+        "Road narrows in the center",
+        "Merging traffic from the left"
+      ],
+      "answers_por": [
+        "Área com escola, jardim de infância, creche, etc.",
+        "Estreitamento de pista no centro",
+        "Confluência à esquerda"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 121,
+      "type": "warning",
+      "meaning_en": "Traffic light ahead",
+      "meaning_por": "Semáforo à frente",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Japan_road_sign_208-2.svg",
+      "answers_en": [
+        "Traffic light ahead",
+        "Steep decline ahead (e.g. 10%)",
+        "Area with a school, kindergarten, or nursery, etc."
+      ],
+      "answers_por": [
+        "Semáforo à frente",
+        "Declive de 10%",
+        "Área com escola, jardim de infância, creche, etc."
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 122,
+      "type": "warning",
+      "meaning_en": "Slippery road surface",
+      "meaning_por": "Pista escorregadia",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/4/40/Japan_road_sign_209.svg",
+      "answers_en": [
+        "Slippery road surface",
+        "Uneven/bumpy road surface",
+        "Road works ahead"
+      ],
+      "answers_por": [
+        "Pista escorregadia",
+        "Pista ondulada",
+        "Obras"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 123,
+      "type": "warning",
+      "meaning_en": "Area with risk of landslide/rockfall",
+      "meaning_por": "Área com desmoronamento",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_209-2.svg",
+      "answers_en": [
+        "Area with risk of landslide/rockfall",
+        "Side road to the right ahead",
+        "T-intersection ahead"
+      ],
+      "answers_por": [
+        "Área com desmoronamento",
+        "Via lateral à direita",
+        "Intersecção em \"T\""
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 124,
+      "type": "warning",
+      "meaning_en": "Uneven/bumpy road surface",
+      "meaning_por": "Pista ondulada",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_209-3.svg",
+      "answers_en": [
+        "Uneven/bumpy road surface",
+        "Road narrows in the center",
+        "Sharp curve ahead (right or left)"
+      ],
+      "answers_por": [
+        "Pista ondulada",
+        "Estreitamento de pista no centro",
+        "Curva acentuada à direita (à esquerda)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 125,
+      "type": "warning",
+      "meaning_en": "Merging traffic from the left",
+      "meaning_por": "Confluência à esquerda",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_210.svg",
+      "answers_en": [
+        "Merging traffic from the left",
+        "Road narrows in the center",
+        "Road narrows on the right (left)"
+      ],
+      "answers_por": [
+        "Confluência à esquerda",
+        "Estreitamento de pista no centro",
+        "Estreitamento de pista à direita (esquerda)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 126,
+      "type": "warning",
+      "meaning_en": "Road narrows on the right (left)",
+      "meaning_por": "Estreitamento de pista à direita (esquerda)",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_211.svg",
+      "answers_en": [
+        "Road narrows on the right (left)",
+        "Steep decline ahead (e.g. 10%)",
+        "Two-way traffic ahead"
+      ],
+      "answers_por": [
+        "Estreitamento de pista à direita (esquerda)",
+        "Declive de 10%",
+        "Mão dupla adiante"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 127,
+      "type": "warning",
+      "meaning_en": "Road narrows in the center",
+      "meaning_por": "Estreitamento de pista no centro",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_212.svg",
+      "answers_en": [
+        "Road narrows in the center",
+        "Winding road ahead (right or left)",
+        "Side wind"
+      ],
+      "answers_por": [
+        "Estreitamento de pista no centro",
+        "Curva sinuosa à direita (esquerda)",
+        "Vento lateral"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 128,
+      "type": "warning",
+      "meaning_en": "Two-way traffic ahead",
+      "meaning_por": "Mão dupla adiante",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_212-2.svg",
+      "answers_en": [
+        "Two-way traffic ahead",
+        "Steep decline ahead (e.g. 10%)",
+        "Area with risk of landslide/rockfall"
+      ],
+      "answers_por": [
+        "Mão dupla adiante",
+        "Declive de 10%",
+        "Área com desmoronamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 129,
+      "type": "warning",
+      "meaning_en": "Steep incline ahead (e.g. 10%)",
+      "meaning_por": "Aclive de 10%",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_212-3.svg",
+      "answers_en": [
+        "Steep incline ahead (e.g. 10%)",
+        "Road narrows on the right (left)",
+        "Sharp curve ahead (right or left)"
+      ],
+      "answers_por": [
+        "Aclive de 10%",
+        "Estreitamento de pista à direita (esquerda)",
+        "Curva acentuada à direita (à esquerda)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 130,
+      "type": "warning",
+      "meaning_en": "Steep decline ahead (e.g. 10%)",
+      "meaning_por": "Declive de 10%",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_212-4.svg",
+      "answers_en": [
+        "Steep decline ahead (e.g. 10%)",
+        "Road narrows in the center",
+        "Two-way traffic ahead"
+      ],
+      "answers_por": [
+        "Declive de 10%",
+        "Estreitamento de pista no centro",
+        "Mão dupla adiante"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 131,
+      "type": "warning",
+      "meaning_en": "Road works ahead",
+      "meaning_por": "Obras",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_213.svg",
+      "answers_en": [
+        "Road works ahead",
+        "Winding road ahead (right or left)",
+        "Traffic light ahead"
+      ],
+      "answers_por": [
+        "Obras",
+        "Curva sinuosa à direita (esquerda)",
+        "Semáforo à frente"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 132,
+      "type": "warning",
+      "meaning_en": "Side wind",
+      "meaning_por": "Vento lateral",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_214.svg",
+      "answers_en": [
+        "Side wind",
+        "Sharp S-curve ahead (right then left)",
+        "Road works ahead"
+      ],
+      "answers_por": [
+        "Vento lateral",
+        "Curva acentuada em \"S\" à direita e à esquerda",
+        "Obras"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 133,
+      "type": "warning",
+      "meaning_en": "Wild animals crossing",
+      "meaning_por": "Animais selvagens",
+      "meaning_tag": null,
+      "reference": "https://upload.wikimedia.org/wikipedia/commons/4/45/Japan_road_sign_214-2.svg",
+      "answers_en": [
+        "Wild animals crossing",
+        "Roundabout ahead",
+        "T-intersection ahead"
+      ],
+      "answers_por": [
+        "Animais selvagens",
+        "Intersecção em círculo",
+        "Intersecção em \"T\""
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 134,
+      "type": "warning",
+      "meaning_en": "Other hazards (generic warning, unspecified)",
+      "meaning_por": "Outros perigos",
+      "meaning_tag": null,
+      "reference": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_road_sign_215.svg",
+      "answers_en": [
+        "Other hazards (generic warning, unspecified)",
+        "Crossroads ahead",
+        "Sharp S-curve ahead (right then left)"
+      ],
+      "answers_por": [
+        "Outros perigos",
+        "Cruzamento de vias",
+        "Curva acentuada em \"S\" à direita e à esquerda"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 135,
+      "type": "horizontal",
+      "meaning_en": "U-turns are prohibited",
+      "meaning_por": "É proibido retornar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/01.png",
+      "answers_en": [
+        "U-turns are prohibited",
+        "Crossing into another lane is prohibited",
+        "Common bicycles are prohibited from accessing the intersection"
+      ],
+      "answers_por": [
+        "É proibido retornar",
+        "Proibição de transposição de pista",
+        "É proibido à bicicleta comum acessar o cruzamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 136,
+      "type": "horizontal",
+      "meaning_en": "Overtaking and crossing into the right-hand lane are both prohibited",
+      "meaning_por": "É proibida a ultrapassagem e a transposição na via da direita",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/02.png",
+      "answers_en": [
+        "Overtaking and crossing into the right-hand lane are both prohibited",
+        "Bicycle crossing",
+        "Approaching a safety zone or obstacle in the road"
+      ],
+      "answers_por": [
+        "É proibida a ultrapassagem e a transposição na via da direita",
+        "Faixa de travessia de bicicletas",
+        "Ao aproximar-se zona de segurança ou de obstáculo sobre a via"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 137,
+      "type": "horizontal",
+      "meaning_en": "Crossing into another lane is prohibited",
+      "meaning_por": "Proibição de transposição de pista",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/03.png",
+      "answers_en": [
+        "Crossing into another lane is prohibited",
+        "Shoulder exclusive for pedestrians",
+        "Shoulder where stopping and parking are prohibited"
+      ],
+      "answers_por": [
+        "Proibição de transposição de pista",
+        "Acostamento exclusivo para pedestres",
+        "Acostamento onde é proibido estacionar e parar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 138,
+      "type": "horizontal",
+      "meaning_en": "Stopping and parking are both prohibited (curb marking)",
+      "meaning_por": "É proibido estacionar e parar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/04.png",
+      "answers_en": [
+        "Stopping and parking are both prohibited (curb marking)",
+        "Pedestrian crossing",
+        "Way to turn right and left (intersection guide markings)"
+      ],
+      "answers_por": [
+        "É proibido estacionar e parar",
+        "Faixa de travessia de pedestres",
+        "Forma de dobrar à direita e à esquerda"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 139,
+      "type": "horizontal",
+      "meaning_en": "Parking is prohibited (curb marking)",
+      "meaning_por": "É proibido estacionar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/05.png",
+      "answers_en": [
+        "Parking is prohibited (curb marking)",
+        "Approaching a safety zone or obstacle in the road",
+        "Boundary marking for a tram stop"
+      ],
+      "answers_por": [
+        "É proibido estacionar",
+        "Ao aproximar-se zona de segurança ou de obstáculo sobre a via",
+        "Marca delimitadora para parada de bonde"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 140,
+      "type": "horizontal",
+      "meaning_en": "Maximum speed (painted on road surface)",
+      "meaning_por": "Velocidade máxima",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/06.png",
+      "answers_en": [
+        "Maximum speed (painted on road surface)",
+        "End — indicates the end of the route established by the regulatory marking",
+        "Way to turn left, etc., at a roundabout"
+      ],
+      "answers_por": [
+        "Velocidade máxima",
+        "Término",
+        "Maneira de dobrar à esquerda, etc., na rotatória"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 141,
+      "type": "horizontal",
+      "meaning_en": "Area where entry is prohibited",
+      "meaning_por": "Área onde é proibido entrar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/07.png",
+      "answers_en": [
+        "Area where entry is prohibited",
+        "Main priority road",
+        "U-turns are prohibited"
+      ],
+      "answers_por": [
+        "Área onde é proibido entrar",
+        "Via principal com preferência",
+        "É proibido retornar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 142,
+      "type": "horizontal",
+      "meaning_en": "Area where stopping is prohibited",
+      "meaning_por": "Área onde é proibido parar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/08.png",
+      "answers_en": [
+        "Area where stopping is prohibited",
+        "Boundary marking for a tram stop",
+        "Way to turn right and left (intersection guide markings)"
+      ],
+      "answers_por": [
+        "Área onde é proibido parar",
+        "Marca delimitadora para parada de bonde",
+        "Forma de dobrar à direita e à esquerda"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 143,
+      "type": "horizontal",
+      "meaning_en": "Shoulder (road edge strip)",
+      "meaning_por": "Acostamento",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/09.png",
+      "answers_en": [
+        "Shoulder (road edge strip)",
+        "Crossing diagonally is permitted",
+        "Zone where common bicycles may travel on the sidewalk"
+      ],
+      "answers_por": [
+        "Acostamento",
+        "É permitido atravessar transversalmente",
+        "Zona onde a bicicleta comum pode transitar na calçada"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 144,
+      "type": "horizontal",
+      "meaning_en": "Shoulder where stopping and parking are prohibited",
+      "meaning_por": "Acostamento onde é proibido estacionar e parar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/10.png",
+      "answers_en": [
+        "Shoulder where stopping and parking are prohibited",
+        "Right-angle parking",
+        "Route designated for a tow vehicle to travel in the leftmost lane of the vehicle-exclusive road"
+      ],
+      "answers_por": [
+        "Acostamento onde é proibido estacionar e parar",
+        "Estacionar em ângulo reto",
+        "Indicação de trajeto designado ao veículo de reboque trafegar na primeira pista de rolamento da esquerda da via exclusiva de veículos"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 145,
+      "type": "horizontal",
+      "meaning_en": "Shoulder exclusive for pedestrians",
+      "meaning_por": "Acostamento exclusivo para pedestres",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/11.png",
+      "answers_en": [
+        "Shoulder exclusive for pedestrians",
+        "Parking is prohibited (curb marking)",
+        "Stop line"
+      ],
+      "answers_por": [
+        "Acostamento exclusivo para pedestres",
+        "É proibido estacionar",
+        "Linha de parada"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 146,
+      "type": "horizontal",
+      "meaning_en": "Traffic lane for motorized vehicles",
+      "meaning_por": "Pista de rolamento para veículos motorizados",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/12.png",
+      "answers_en": [
+        "Traffic lane for motorized vehicles",
+        "Stopping and parking are both prohibited (curb marking)",
+        "Pedestrian crossing"
+      ],
+      "answers_por": [
+        "Pista de rolamento para veículos motorizados",
+        "É proibido estacionar e parar",
+        "Faixa de travessia de pedestres"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 147,
+      "type": "horizontal",
+      "meaning_en": "Main priority road",
+      "meaning_por": "Via principal com preferência",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/13.png",
+      "answers_en": [
+        "Main priority road",
+        "Way to turn right and left (intersection guide markings)",
+        "Parallel parking (marked bays)"
+      ],
+      "answers_por": [
+        "Via principal com preferência",
+        "Forma de dobrar à direita e à esquerda",
+        "Estacionamento paralelo"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 148,
+      "type": "horizontal",
+      "meaning_en": "Designation of the traffic lane by motorized vehicle type",
+      "meaning_por": "Determinação da pista de trânsito por tipo de veículo motorizado",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/14.png",
+      "answers_en": [
+        "Designation of the traffic lane by motorized vehicle type",
+        "Common bicycles are prohibited from accessing the intersection",
+        "Parking is prohibited (curb marking)"
+      ],
+      "answers_por": [
+        "Determinação da pista de trânsito por tipo de veículo motorizado",
+        "É proibido à bicicleta comum acessar o cruzamento",
+        "É proibido estacionar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 149,
+      "type": "horizontal",
+      "meaning_en": "Designation of the lane a specific motorized vehicle type must travel in",
+      "meaning_por": "Determinação da pista de rolamento do tipo de veículo motorizado transitar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/15.png",
+      "answers_en": [
+        "Designation of the lane a specific motorized vehicle type must travel in",
+        "Area where entry is prohibited",
+        "Stopping and parking are both prohibited (curb marking)"
+      ],
+      "answers_por": [
+        "Determinação da pista de rolamento do tipo de veículo motorizado transitar",
+        "Área onde é proibido entrar",
+        "É proibido estacionar e parar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 150,
+      "type": "horizontal",
+      "meaning_en": "Designation of the lane a towing tractor must travel in on the high-speed national highway",
+      "meaning_por": "Determinação da pista de rolamento do trator de reboque transitar na rodovia nacional de alta velocidade",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/16.png",
+      "answers_en": [
+        "Designation of the lane a towing tractor must travel in on the high-speed national highway",
+        "Common bicycles are prohibited from accessing the intersection",
+        "Main priority road ahead"
+      ],
+      "answers_por": [
+        "Determinação da pista de rolamento do trator de reboque transitar na rodovia nacional de alta velocidade",
+        "É proibido à bicicleta comum acessar o cruzamento",
+        "Via principal com preferência adiante"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 151,
+      "type": "horizontal",
+      "meaning_en": "Exclusive traffic lane",
+      "meaning_por": "Pista de rolamento exclusiva",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/17.png",
+      "answers_en": [
+        "Exclusive traffic lane",
+        "Area where stopping is prohibited",
+        "Main priority road ahead"
+      ],
+      "answers_por": [
+        "Pista de rolamento exclusiva",
+        "Área onde é proibido parar",
+        "Via principal com preferência adiante"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 152,
+      "type": "horizontal",
+      "meaning_en": "Priority traffic lane for buses, etc.",
+      "meaning_por": "Pista de rolamento prioritário de ônibus coletivo, etc.",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/18.png",
+      "answers_en": [
+        "Priority traffic lane for buses, etc.",
+        "Bicycle crossing",
+        "Designation of the lane a towing tractor must travel in on the high-speed national highway"
+      ],
+      "answers_por": [
+        "Pista de rolamento prioritário de ônibus coletivo, etc.",
+        "Faixa de travessia de bicicletas",
+        "Determinação da pista de rolamento do trator de reboque transitar na rodovia nacional de alta velocidade"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 153,
+      "type": "horizontal",
+      "meaning_en": "Route designated for a tow vehicle to travel in the leftmost lane of the vehicle-exclusive road",
+      "meaning_por": "Indicação de trajeto designado ao veículo de reboque trafegar na primeira pista de rolamento da esquerda da via exclusiva de veículos",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/19.png",
+      "answers_en": [
+        "Route designated for a tow vehicle to travel in the leftmost lane of the vehicle-exclusive road",
+        "Zone where common bicycles may travel on the sidewalk",
+        "Pedestrian crossing"
+      ],
+      "answers_por": [
+        "Indicação de trajeto designado ao veículo de reboque trafegar na primeira pista de rolamento da esquerda da via exclusiva de veículos",
+        "Zona onde a bicicleta comum pode transitar na calçada",
+        "Faixa de travessia de pedestres"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 154,
+      "type": "horizontal",
+      "meaning_en": "Separation of the traffic lane by direction",
+      "meaning_por": "Separação da pista de rolamento por sentido",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/20.png",
+      "answers_en": [
+        "Separation of the traffic lane by direction",
+        "Designation of the lane a specific motorized vehicle type must travel in",
+        "U-turns are prohibited"
+      ],
+      "answers_por": [
+        "Separação da pista de rolamento por sentido",
+        "Determinação da pista de rolamento do tipo de veículo motorizado transitar",
+        "É proibido retornar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 155,
+      "type": "horizontal",
+      "meaning_en": "Way to turn right and left (intersection guide markings)",
+      "meaning_por": "Forma de dobrar à direita e à esquerda",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/21.png",
+      "answers_en": [
+        "Way to turn right and left (intersection guide markings)",
+        "Crossing into another lane is prohibited",
+        "Overtaking and crossing into the right-hand lane are both prohibited"
+      ],
+      "answers_por": [
+        "Forma de dobrar à direita e à esquerda",
+        "Proibição de transposição de pista",
+        "É proibida a ultrapassagem e a transposição na via da direita"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 156,
+      "type": "horizontal",
+      "meaning_en": "Way to turn left, etc., at a roundabout",
+      "meaning_por": "Maneira de dobrar à esquerda, etc., na rotatória",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/21.png",
+      "answers_en": [
+        "Way to turn left, etc., at a roundabout",
+        "Shoulder where stopping and parking are prohibited",
+        "Area with channelizing markings"
+      ],
+      "answers_por": [
+        "Maneira de dobrar à esquerda, etc., na rotatória",
+        "Acostamento onde é proibido estacionar e parar",
+        "Área com marca de canalização"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 157,
+      "type": "horizontal",
+      "meaning_en": "Parallel parking (marked bays)",
+      "meaning_por": "Estacionamento paralelo",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/22.png",
+      "answers_en": [
+        "Parallel parking (marked bays)",
+        "Crossing into another lane is prohibited",
+        "Overtaking and crossing into the right-hand lane are both prohibited"
+      ],
+      "answers_por": [
+        "Estacionamento paralelo",
+        "Proibição de transposição de pista",
+        "É proibida a ultrapassagem e a transposição na via da direita"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 158,
+      "type": "horizontal",
+      "meaning_en": "Right-angle parking",
+      "meaning_por": "Estacionar em ângulo reto",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/23.png",
+      "answers_en": [
+        "Right-angle parking",
+        "Stop line",
+        "Area where entry is prohibited"
+      ],
+      "answers_por": [
+        "Estacionar em ângulo reto",
+        "Linha de parada",
+        "Área onde é proibido entrar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 159,
+      "type": "horizontal",
+      "meaning_en": "Angled parking",
+      "meaning_por": "Estacionar em ângulo",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/24.png",
+      "answers_en": [
+        "Angled parking",
+        "Boundary marking for a tram stop",
+        "Zone where common bicycles may travel on the sidewalk"
+      ],
+      "answers_por": [
+        "Estacionar em ângulo",
+        "Marca delimitadora para parada de bonde",
+        "Zona onde a bicicleta comum pode transitar na calçada"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 160,
+      "type": "horizontal",
+      "meaning_en": "Common bicycles are permitted to travel on the sidewalk",
+      "meaning_por": "É permitido que bicicleta comum transite na calçada",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/25.png",
+      "answers_en": [
+        "Common bicycles are permitted to travel on the sidewalk",
+        "Pedestrian crossing",
+        "Double stop line"
+      ],
+      "answers_por": [
+        "É permitido que bicicleta comum transite na calçada",
+        "Faixa de travessia de pedestres",
+        "Linha de parada dupla"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 161,
+      "type": "horizontal",
+      "meaning_en": "Zone where common bicycles may travel on the sidewalk",
+      "meaning_por": "Zona onde a bicicleta comum pode transitar na calçada",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/26.png",
+      "answers_en": [
+        "Zone where common bicycles may travel on the sidewalk",
+        "End — indicates the end of the route established by the regulatory marking",
+        "Common bicycles are prohibited from accessing the intersection"
+      ],
+      "answers_por": [
+        "Zona onde a bicicleta comum pode transitar na calçada",
+        "Término",
+        "É proibido à bicicleta comum acessar o cruzamento"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 162,
+      "type": "horizontal",
+      "meaning_en": "Common bicycles are prohibited from accessing the intersection",
+      "meaning_por": "É proibido à bicicleta comum acessar o cruzamento",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/27.png",
+      "answers_en": [
+        "Common bicycles are prohibited from accessing the intersection",
+        "Keep right",
+        "Traffic lane for motorized vehicles"
+      ],
+      "answers_por": [
+        "É proibido à bicicleta comum acessar o cruzamento",
+        "Transite à direita",
+        "Pista de rolamento para veículos motorizados"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 163,
+      "type": "horizontal",
+      "meaning_en": "End — indicates the end of the route established by the regulatory marking",
+      "meaning_por": "Término",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/28.png",
+      "answers_en": [
+        "End — indicates the end of the route established by the regulatory marking",
+        "Shoulder exclusive for pedestrians",
+        "Parking is prohibited (curb marking)"
+      ],
+      "answers_por": [
+        "Término",
+        "Acostamento exclusivo para pedestres",
+        "É proibido estacionar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 164,
+      "type": "horizontal",
+      "meaning_en": "Pedestrian crossing",
+      "meaning_por": "Faixa de travessia de pedestres",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/001.png",
+      "answers_en": [
+        "Pedestrian crossing",
+        "Common bicycles are permitted to travel on the sidewalk",
+        "Designation of the traffic lane by motorized vehicle type"
+      ],
+      "answers_por": [
+        "Faixa de travessia de pedestres",
+        "É permitido que bicicleta comum transite na calçada",
+        "Determinação da pista de trânsito por tipo de veículo motorizado"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 165,
+      "type": "horizontal",
+      "meaning_en": "Crossing diagonally is permitted",
+      "meaning_por": "É permitido atravessar transversalmente",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/002.png",
+      "answers_en": [
+        "Crossing diagonally is permitted",
+        "Priority traffic lane for buses, etc.",
+        "Shoulder exclusive for pedestrians"
+      ],
+      "answers_por": [
+        "É permitido atravessar transversalmente",
+        "Pista de rolamento prioritário de ônibus coletivo, etc.",
+        "Acostamento exclusivo para pedestres"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 166,
+      "type": "horizontal",
+      "meaning_en": "Bicycle crossing",
+      "meaning_por": "Faixa de travessia de bicicletas",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/003.png",
+      "answers_en": [
+        "Bicycle crossing",
+        "Approach markings for the pedestrian and bicycle crossing",
+        "End — indicates the end of the route established by the regulatory marking"
+      ],
+      "answers_por": [
+        "Faixa de travessia de bicicletas",
+        "Marcas de aproximação da faixa de travessia de pedestres e de bicicletas",
+        "Término"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 167,
+      "type": "horizontal",
+      "meaning_en": "Keep right",
+      "meaning_por": "Transite à direita",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/004.png",
+      "answers_en": [
+        "Keep right",
+        "Direction of traffic flow",
+        "Parking is prohibited (curb marking)"
+      ],
+      "answers_por": [
+        "Transite à direita",
+        "Sentido do fluxo de circulação",
+        "É proibido estacionar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 168,
+      "type": "horizontal",
+      "meaning_en": "Stop line",
+      "meaning_por": "Linha de parada",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/005.png",
+      "answers_en": [
+        "Stop line",
+        "Separation of the traffic lane by direction",
+        "Area where entry is prohibited"
+      ],
+      "answers_por": [
+        "Linha de parada",
+        "Separação da pista de rolamento por sentido",
+        "Área onde é proibido entrar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 169,
+      "type": "horizontal",
+      "meaning_en": "Double stop line",
+      "meaning_por": "Linha de parada dupla",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/006.png",
+      "answers_en": [
+        "Double stop line",
+        "Priority traffic lane for buses, etc.",
+        "U-turns are prohibited"
+      ],
+      "answers_por": [
+        "Linha de parada dupla",
+        "Pista de rolamento prioritário de ônibus coletivo, etc.",
+        "É proibido retornar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 170,
+      "type": "horizontal",
+      "meaning_en": "Direction of traffic flow",
+      "meaning_por": "Sentido do fluxo de circulação",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/007.png",
+      "answers_en": [
+        "Direction of traffic flow",
+        "Center dividing line",
+        "Crossing into another lane is prohibited"
+      ],
+      "answers_por": [
+        "Sentido do fluxo de circulação",
+        "Linha divisória do centro",
+        "Proibição de transposição de pista"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 171,
+      "type": "horizontal",
+      "meaning_en": "Center dividing line",
+      "meaning_por": "Linha divisória do centro",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/008-2.png",
+      "answers_en": [
+        "Center dividing line",
+        "Area where stopping is prohibited",
+        "Priority traffic lane for buses, etc."
+      ],
+      "answers_por": [
+        "Linha divisória do centro",
+        "Área onde é proibido parar",
+        "Pista de rolamento prioritário de ônibus coletivo, etc."
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 172,
+      "type": "horizontal",
+      "meaning_en": "Dividing line",
+      "meaning_por": "Linha divisória",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/009.png",
+      "answers_en": [
+        "Dividing line",
+        "Zone where common bicycles may travel on the sidewalk",
+        "Bicycle crossing"
+      ],
+      "answers_por": [
+        "Linha divisória",
+        "Zona onde a bicicleta comum pode transitar na calçada",
+        "Faixa de travessia de bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 173,
+      "type": "horizontal",
+      "meaning_en": "Safety zone",
+      "meaning_por": "Zona de segurança",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/010.png",
+      "answers_en": [
+        "Safety zone",
+        "Designation of the lane a specific motorized vehicle type must travel in",
+        "Way to turn left, etc., at a roundabout"
+      ],
+      "answers_por": [
+        "Zona de segurança",
+        "Determinação da pista de rolamento do tipo de veículo motorizado transitar",
+        "Maneira de dobrar à esquerda, etc., na rotatória"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 174,
+      "type": "horizontal",
+      "meaning_en": "Approaching a safety zone or obstacle in the road",
+      "meaning_por": "Ao aproximar-se zona de segurança ou de obstáculo sobre a via",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/011.png",
+      "answers_en": [
+        "Approaching a safety zone or obstacle in the road",
+        "Zone where common bicycles may travel on the sidewalk",
+        "Parallel parking (marked bays)"
+      ],
+      "answers_por": [
+        "Ao aproximar-se zona de segurança ou de obstáculo sobre a via",
+        "Zona onde a bicicleta comum pode transitar na calçada",
+        "Estacionamento paralelo"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 175,
+      "type": "horizontal",
+      "meaning_en": "Area with channelizing markings",
+      "meaning_por": "Área com marca de canalização",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/012.jpeg",
+      "answers_en": [
+        "Area with channelizing markings",
+        "Overtaking and crossing into the right-hand lane are both prohibited",
+        "Approach markings for the pedestrian and bicycle crossing"
+      ],
+      "answers_por": [
+        "Área com marca de canalização",
+        "É proibida a ultrapassagem e a transposição na via da direita",
+        "Marcas de aproximação da faixa de travessia de pedestres e de bicicletas"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 176,
+      "type": "horizontal",
+      "meaning_en": "Boundary marking for a tram stop",
+      "meaning_por": "Marca delimitadora para parada de bonde",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/013.png",
+      "answers_en": [
+        "Boundary marking for a tram stop",
+        "Parking is prohibited (curb marking)",
+        "Traffic lane for motorized vehicles"
+      ],
+      "answers_por": [
+        "Marca delimitadora para parada de bonde",
+        "É proibido estacionar",
+        "Pista de rolamento para veículos motorizados"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 177,
+      "type": "horizontal",
+      "meaning_en": "Approach markings for the pedestrian and bicycle crossing",
+      "meaning_por": "Marcas de aproximação da faixa de travessia de pedestres e de bicicletas",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/014.png",
+      "answers_en": [
+        "Approach markings for the pedestrian and bicycle crossing",
+        "Crossing diagonally is permitted",
+        "Pedestrian crossing"
+      ],
+      "answers_por": [
+        "Marcas de aproximação da faixa de travessia de pedestres e de bicicletas",
+        "É permitido atravessar transversalmente",
+        "Faixa de travessia de pedestres"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 178,
+      "type": "horizontal",
+      "meaning_en": "Main priority road ahead",
+      "meaning_por": "Via principal com preferência adiante",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/015.png",
+      "answers_en": [
+        "Main priority road ahead",
+        "Double stop line",
+        "Stop line"
+      ],
+      "answers_por": [
+        "Via principal com preferência adiante",
+        "Linha de parada dupla",
+        "Linha de parada"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 179,
+      "type": "police",
+      "meaning_en": "When the officer's arms are extended horizontally (has the same meaning as when the arms are lowered, without changing the direction the body is facing)",
+      "meaning_por": "Quando estiver com os braços estendidos na posição horizontal (tem o mesmo significado de quando estiver com os braços descidos, sem mudar a direção do corpo)",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/p1.png",
+      "answers_en": [
+        "When the officer's arms are extended horizontally (has the same meaning as when the arms are lowered, without changing the direction the body is facing)",
+        "When the officer raises the lantern vertically",
+        "When the officer's arms are raised to the vertical position (the time taken to raise the arms from horizontal to vertical, and to lower them back, carries the same meaning)"
+      ],
+      "answers_por": [
+        "Quando estiver com os braços estendidos na posição horizontal (tem o mesmo significado de quando estiver com os braços descidos, sem mudar a direção do corpo)",
+        "Quando levantar a lanterna verticalmente",
+        "Quando estiver com os braços levantados na posição vertical (o tempo em que se levanta os braços da posição horizontal à posição vertical e do tempo de voltar da posição vertical à posição horizontal têm o mesmo significado)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 180,
+      "type": "police",
+      "meaning_en": "When the officer's arms are raised to the vertical position (the time taken to raise the arms from horizontal to vertical, and to lower them back, carries the same meaning)",
+      "meaning_por": "Quando estiver com os braços levantados na posição vertical (o tempo em que se levanta os braços da posição horizontal à posição vertical e do tempo de voltar da posição vertical à posição horizontal têm o mesmo significado)",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/p2.png",
+      "answers_en": [
+        "When the officer's arms are raised to the vertical position (the time taken to raise the arms from horizontal to vertical, and to lower them back, carries the same meaning)",
+        "When the officer raises the lantern vertically",
+        "When the officer's arms are extended horizontally (has the same meaning as when the arms are lowered, without changing the direction the body is facing)"
+      ],
+      "answers_por": [
+        "Quando estiver com os braços levantados na posição vertical (o tempo em que se levanta os braços da posição horizontal à posição vertical e do tempo de voltar da posição vertical à posição horizontal têm o mesmo significado)",
+        "Quando levantar a lanterna verticalmente",
+        "Quando estiver com os braços estendidos na posição horizontal (tem o mesmo significado de quando estiver com os braços descidos, sem mudar a direção do corpo)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 181,
+      "type": "police",
+      "meaning_en": "When the officer is swinging the lantern laterally (side to side)",
+      "meaning_por": "Quando estiver balançando a lanterna lateralmente",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/p3.png",
+      "answers_en": [
+        "When the officer is swinging the lantern laterally (side to side)",
+        "When the officer's arms are raised to the vertical position (the time taken to raise the arms from horizontal to vertical, and to lower them back, carries the same meaning)",
+        "When the officer's arms are extended horizontally (has the same meaning as when the arms are lowered, without changing the direction the body is facing)"
+      ],
+      "answers_por": [
+        "Quando estiver balançando a lanterna lateralmente",
+        "Quando estiver com os braços levantados na posição vertical (o tempo em que se levanta os braços da posição horizontal à posição vertical e do tempo de voltar da posição vertical à posição horizontal têm o mesmo significado)",
+        "Quando estiver com os braços estendidos na posição horizontal (tem o mesmo significado de quando estiver com os braços descidos, sem mudar a direção do corpo)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 182,
+      "type": "police",
+      "meaning_en": "When the officer raises the lantern vertically",
+      "meaning_por": "Quando levantar a lanterna verticalmente",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/p4.png",
+      "answers_en": [
+        "When the officer raises the lantern vertically",
+        "When the officer is swinging the lantern laterally (side to side)",
+        "When the officer's arms are raised to the vertical position (the time taken to raise the arms from horizontal to vertical, and to lower them back, carries the same meaning)"
+      ],
+      "answers_por": [
+        "Quando levantar a lanterna verticalmente",
+        "Quando estiver balançando a lanterna lateralmente",
+        "Quando estiver com os braços levantados na posição vertical (o tempo em que se levanta os braços da posição horizontal à posição vertical e do tempo de voltar da posição vertical à posição horizontal têm o mesmo significado)"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 183,
+      "type": "auxiliary",
+      "meaning_en": "Legend of the signal-related plate indicating the specific way to cross (pedestrians only, diagonal crossing only, bicycle+pedestrian only, bus only)",
+      "meaning_por": "Legenda da placa dos semáforos que indica a forma específica de transitar",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/l1.png",
+      "answers_en": [
+        "Legend of the signal-related plate indicating the specific way to cross (pedestrians only, diagonal crossing only, bicycle+pedestrian only, bus only)",
+        "Caution items — details additional caution items related to the main sign",
+        "Free space — indicates the clear space until the start of the regulated stretch"
+      ],
+      "answers_por": [
+        "Legenda da placa dos semáforos que indica a forma específica de transitar",
+        "Itens de cuidado",
+        "Espaço livre"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 184,
+      "type": "auxiliary",
+      "meaning_en": "Legend of the plate indicating a time-limited parking area",
+      "meaning_por": "Legenda da placa que indica a área de estacionamento com tempo limitado",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/l2.png",
+      "answers_en": [
+        "Legend of the plate indicating a time-limited parking area",
+        "Regulation legend — written caption explaining the regulation indicated by the main sign",
+        "End — marks the end of the stretch where the regulation was in effect"
+      ],
+      "answers_por": [
+        "Legenda da placa que indica a área de estacionamento com tempo limitado",
+        "Legenda da regulamentação",
+        "Término"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 185,
+      "type": "auxiliary",
+      "meaning_en": "Legend of the plate indicating the area where the police or traffic guard install the wheel immobilization device",
+      "meaning_por": "Legenda da placa que indica a área onde o policial ou guarda de trânsito instalam o dispositivo de imobilização das rodas",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/l3.png",
+      "answers_en": [
+        "Legend of the plate indicating the area where the police or traffic guard install the wheel immobilization device",
+        "Caution — level crossing",
+        "Direction — indicates the direction of the destination or location signposted"
+      ],
+      "answers_por": [
+        "Legenda da placa que indica a área onde o policial ou guarda de trânsito instalam o dispositivo de imobilização das rodas",
+        "Cuidado - Passagem de nível",
+        "Direção"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 186,
+      "type": "auxiliary",
+      "meaning_en": "Legend of the plate indicating there is a parking ticket dispenser",
+      "meaning_por": "Legenda da placa que indica que há expedidora de bilhete de estacionamento",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/l4.png",
+      "answers_en": [
+        "Legend of the plate indicating there is a parking ticket dispenser",
+        "Within the area/route — indicates the vehicle is already inside the regulated area or stretch",
+        "School route"
+      ],
+      "answers_por": [
+        "Legenda da placa que indica que há expedidora de bilhete de estacionamento",
+        "Dentro da área e trajeto",
+        "Caminho escolar"
+      ],
+      "answers_tag": null
+    },
+    {
+      "id": 187,
+      "type": "auxiliary",
+      "meaning_en": "Legend of the plate indicating that turning left is permitted regardless of the traffic light signal",
+      "meaning_por": "Legenda da placa que indica que se pode dobrar à esquerda, independentemente da sinalização semafórica",
+      "meaning_tag": null,
+      "reference": "src/assets/signs/l5.jpeg",
+      "answers_en": [
+        "Legend of the plate indicating that turning left is permitted regardless of the traffic light signal",
+        "Regulation legend — written caption explaining the regulation indicated by the main sign",
+        "Caution — animals"
+      ],
+      "answers_por": [
+        "Legenda da placa que indica que se pode dobrar à esquerda, independentemente da sinalização semafórica",
+        "Legenda da regulamentação",
+        "Cuidado - Animais"
+      ],
+      "answers_tag": null
+    }
+  ]
+}
